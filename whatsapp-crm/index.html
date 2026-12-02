@@ -42,15 +42,13 @@
     "name": "The Growth Door",
     "url": "https://thegrowthdoor.in/"
   },
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "WhatsApp CRM",
-      "price": "1999",
-      "priceCurrency": "INR",
-      "description": "Monthly subscription. One-time setup Rs. 4,999."
-    }
-  ]
+  "offers": {
+    "@type": "Offer",
+    "name": "WhatsApp CRM",
+    "price": "1999",
+    "priceCurrency": "INR",
+    "description": "Monthly subscription. One-time setup Rs. 4,999. First month total Rs. 6,998. Meta messaging charges are billed separately by Meta."
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -79,7 +77,7 @@
       "name": "What does Meta charge, and do you add anything?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Meta WhatsApp messaging charges are billed separately according to Meta's applicable pricing. Your payment method is used directly, with zero markup from The Growth Door."
+        "text": "Meta messaging charges are billed by Meta to your business's own payment method. Rates follow Meta's current rate card. The Growth Door adds zero markup."
       }
     },
     {
@@ -103,7 +101,23 @@
       "name": "How long does setup take, and who does it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do the full setup for you: number connection, inbox configuration and a live test enquiry before go-live. Your exact timeline is confirmed during onboarding."
+        "text": "We do the setup for you. Setup includes account configuration and onboarding support, and we run a live test enquiry before go-live. WhatsApp number eligibility and template approval depend on Meta, so the exact timeline is confirmed during onboarding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if WhatsApp onboarding cannot be completed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If onboarding cannot be successfully completed, eligible customers qualify for a 90% setup fee refund after eligibility review. On the standard Rs. 4,999 setup fee, the eligible refund is Rs. 4,499.10, processed within 7 to 10 days after approval. The setup fee is non-refundable after successful integration, except where law or agreement requires."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel, and what happens to my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can request cancellation through our support channels. There is no annual lock-in and no cancellation fee. After cancellation, account data is retained for 30 days, subject to applicable law. Supported standard data export options are available on authorized request."
       }
     }
   ]
@@ -332,7 +346,7 @@
         <article class="card reveal"><h3>Labels that track every enquiry</h3><p>New lead, follow-up, converted, lost. One glance shows where every enquiry stands.</p></article>
         <article class="card reveal"><h3>Automatic labelling and assignment</h3><p>New WhatsApp enquiries are labelled and assigned by rules the moment they arrive. The queue organises itself as enquiries land.</p></article>
         <article class="card reveal"><h3>Canned responses</h3><p>Your team's most common answers saved as one-tap replies, in your words, ready in seconds.</p></article>
-        <article class="card reveal"><h3>Instagram comment to DM</h3><p>When someone comments the keyword on your post, they get the details by DM automatically, once per person, no duplicates.</p></article>
+        <article class="card reveal"><h3>Instagram enquiries</h3><p>Instagram messages can be handled alongside WhatsApp and email in the shared inbox, so your team replies from one place.</p></article>
         <article class="card reveal"><h3>Reports and phone access</h3><p>Conversation, agent and label reports built in. The inbox also installs on your phone as an app, so the queue travels with you.</p></article>
       </div>
     </div>
@@ -342,7 +356,7 @@
     <div class="container">
       <div class="crm-proof reveal">
         <h2>We sell the system we use</h2>
-        <p>Running live in our own systems today: website enquiries from LeadDoor flow into Growmo CRM automatically, and every new WhatsApp enquiry in our inbox is labelled and assigned by automation rules.</p>
+        <p>Running in our own systems today: our website enquiries are tracked in Growmo CRM, and every new WhatsApp enquiry in our inbox is labelled and assigned by automation rules.</p>
       </div>
     </div>
   </section>
@@ -378,32 +392,57 @@
     </div>
   </section>
 
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="reveal">See the workspace your team will use</h2>
+      <p class="section-sub reveal">Contacts, automation rules and campaigns from the actual WhatsApp CRM interface.</p>
+      <div class="card-grid two"><figure class="reveal" style="margin:0"><img src="/assets/products/whatsapp-crm/contact-management.png" alt="WhatsApp CRM contact management screen" loading="lazy" style="width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)"><figcaption style="margin-top:10px;color:var(--muted);font-size:.95rem">Contact management with labels and tags.</figcaption></figure><figure class="reveal" style="margin:0"><img src="/assets/products/whatsapp-crm/automation-rules.png" alt="WhatsApp CRM automation rules screen" loading="lazy" style="width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)"><figcaption style="margin-top:10px;color:var(--muted);font-size:.95rem">Automation rules for new lead tagging and assignment.</figcaption></figure><figure class="reveal" style="margin:0"><img src="/assets/products/whatsapp-crm/campaigns.png" alt="WhatsApp CRM campaigns screen" loading="lazy" style="width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)"><figcaption style="margin-top:10px;color:var(--muted);font-size:.95rem">Campaigns area for approved follow-up messages.</figcaption></figure></div>
+      <p class="crm-note reveal">Demo data shown for illustration. Screens from the actual product interface.</p>
+    </div>
+  </section>
+
+
   <section class="section" id="pricing" style="padding-top:0">
     <div class="container">
       <h2 class="reveal">Simple pricing. No per-message markup from us.</h2>
       <p class="section-sub reveal">One setup, one monthly plan. What you pay is written here in full.</p>
-      <div class="crm-price-grid">
+      <div class="crm-price-grid growmo-price-grid" style="grid-template-columns:minmax(0,560px);justify-content:center">
         <div class="price-block crm-featured reveal">
           <div>
             <p class="crm-pill">WhatsApp CRM</p>
             <div class="amount">Rs. 4,999</div>
-            <div class="per">one-time setup, then Rs. 1,999 per month</div>
+            <div class="per">one-time setup, then Rs. 1,999 per month. First month total Rs. 6,998.</div>
             <ul>
               <li>Number connection on the official platform</li>
               <li>Inbox configured: labels, assignment rules, canned responses</li>
               <li>Team access and phone app setup</li>
+              <li>No additional per-user subscription surcharge, subject to technical capacity</li>
               <li>Go-live test enquiry, end to end</li>
-              <li>Support from the founder</li>
             </ul>
           </div>
           <div class="price-cta">
             <a class="btn btn-orange btn-lg magnetic" href="https://wa.me/918056620827?text=Hi%20The%20Growth%20Door%2C%20I%20want%20to%20see%20a%20demo%20of%20the%20WhatsApp%20CRM%20for%20my%20business." target="_blank" rel="noopener">Start with a Demo</a>
           </div>
         </div>
-</div>
-      <p class="crm-note reveal">Meta WhatsApp messaging charges are billed separately according to Meta's applicable pricing. Your payment method is used directly, with zero markup from The Growth Door.</p>
+      </div>
+      <p class="crm-note reveal">Meta messaging charges are billed by Meta to your business's own payment method. Rates follow Meta's current rate card, with zero markup from The Growth Door. Setup includes account configuration and onboarding support; WhatsApp number eligibility and template approval depend on Meta.</p>
     </div>
   </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="reveal">Billing, cancellation and support</h2>
+      <p class="section-sub reveal">The commercial terms that apply to this CRM subscription, stated plainly.</p>
+      <div class="card-grid three">
+        <article class="card reveal"><h3>Billing and renewal</h3><p>Setup fees are payable 100% in advance and subscriptions are billed monthly in advance. Renewal reminders are sent 7, 3 and 1 days before expiry, with a 3-day grace period. If payment remains outstanding after the grace period, the service may be suspended and reactivated after payment, subject to account and data availability. There is no standard reactivation fee. No GST is charged. The Growth Door is currently not registered under GST and has no GSTIN; prices are not GST-inclusive or GST-exempt and GST input tax credit is not available.</p></article>
+        <article class="card reveal"><h3>Cancellation and refunds</h3><p>You may request cancellation through our official support channels. There is no annual lock-in and no cancellation fee. No mandatory notice period or automatic prorated refund is promised. If WhatsApp onboarding cannot be successfully completed, eligible customers qualify for a 90% setup fee refund after eligibility review, processed within 7 to 10 days after approval. The setup fee is non-refundable after successful integration, except where law or agreement requires.</p></article>
+        <article class="card reveal"><h3>Data and support</h3><p>After cancellation, account data is retained for 30 days, subject to applicable law. Supported standard data export options are available on authorized request, including contacts CSV export. Human support is generally available 9 AM to 10 PM IST, including Sundays, subject to availability. No guaranteed response or resolution SLA is offered unless agreed in writing.</p></article>
+      </div>
+      <p class="crm-note reveal">Full details: <a href="/crm-subscription-terms/">CRM Subscription Terms</a> and <a href="/refund-cancellation-policy/">Refund and Cancellation Policy</a>.</p>
+    </div>
+  </section>
+
 
   <section class="section" style="padding-top:0">
     <div class="container">
@@ -424,10 +463,12 @@
       <p class="section-sub reveal">Before you book the demo.</p>
       <details class="faq-item reveal"><summary>Do I have to change my WhatsApp number?</summary><p>We help connect an eligible existing or new business number to the official WhatsApp Business Platform. Number availability and migration options are confirmed during onboarding.</p></details>
       <details class="faq-item reveal"><summary>Is this the WhatsApp Business App?</summary><p>No. The app lives on one phone, with linked devices for a small team. This is a shared team workspace on the official WhatsApp Business Platform, with WhatsApp, Instagram, Facebook and email in one inbox, and an assigned owner for every conversation.</p></details>
-      <details class="faq-item reveal"><summary>What does Meta charge, and do you add anything?</summary><p>Meta WhatsApp messaging charges are billed separately according to Meta&#x27;s applicable pricing. Your payment method is used directly, with zero markup from The Growth Door.</p></details>
+      <details class="faq-item reveal"><summary>What does Meta charge, and do you add anything?</summary><p>Meta messaging charges are billed by Meta to your business&#x27;s own payment method. Rates follow Meta&#x27;s current rate card. The Growth Door adds zero markup.</p></details>
       <details class="faq-item reveal"><summary>Can it send offers and broadcast messages to my customers?</summary><p>WhatsApp supports approved business-initiated message templates for eligible, opted-in recipients. Campaign availability and setup depend on the configured account and current testing status. We confirm this during onboarding.</p></details>
       <details class="faq-item reveal"><summary>Will AI reply to my customers automatically?</summary><p>No. This is a team inbox, not an AI responder. Automation labels and assigns enquiries the moment they arrive, and your team replies personally, with saved one-tap responses for speed.</p></details>
-      <details class="faq-item reveal"><summary>How long does setup take, and who does it?</summary><p>We do the full setup for you: number connection, inbox configuration and a live test enquiry before go-live. Your exact timeline is confirmed during onboarding.</p></details>
+      <details class="faq-item reveal"><summary>How long does setup take, and who does it?</summary><p>We do the setup for you. Setup includes account configuration and onboarding support, and we run a live test enquiry before go-live. WhatsApp number eligibility and template approval depend on Meta, so the exact timeline is confirmed during onboarding.</p></details>
+      <details class="faq-item reveal"><summary>What if WhatsApp onboarding cannot be completed?</summary><p>If onboarding cannot be successfully completed, eligible customers qualify for a 90% setup fee refund after eligibility review. On the standard Rs. 4,999 setup fee, the eligible refund is Rs. 4,499.10, processed within 7 to 10 days after approval. The setup fee is non-refundable after successful integration, except where law or agreement requires.</p></details>
+      <details class="faq-item reveal"><summary>Can I cancel, and what happens to my data?</summary><p>You can request cancellation through our support channels. There is no annual lock-in and no cancellation fee. After cancellation, account data is retained for 30 days, subject to applicable law. Supported standard data export options are available on authorized request.</p></details>
     </div>
   </section>
 
