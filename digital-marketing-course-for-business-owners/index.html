@@ -249,14 +249,20 @@ body.dm-owners .dm-skills span{border-color:#E8C7AC;background:#fff;color:var(--
 /* Footer has 4 blocks (brand, Explore, Contact, Newsletter): use 4 columns so
    Newsletter does not wrap to a second row leaving a large empty area */
 .svc-footer{padding-top:44px}
-.footer-inner{grid-template-columns:1.15fr .75fr .9fr 1.1fr;gap:36px;align-items:start}
+.footer-inner{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.75fr) minmax(0,.9fr) minmax(0,1.1fr)!important;gap:36px;align-items:start}
+.footer-inner>*{min-width:0}
+.tgd-newsletter{grid-column:auto!important;min-width:0}
+.cta-band p.cta-contact{max-width:880px;margin-left:auto;margin-right:auto;text-wrap:balance}
+.cta-location{white-space:nowrap}
+.nl-privacy{white-space:nowrap}
+.tgd-newsletter p a{display:inline!important;padding:0!important}
 .tgd-newsletter input{box-sizing:border-box}
 .copyright{padding-bottom:24px}
 .dm-sticky,.wa-float{transition:opacity .25s}
-@media(max-width:900px){.footer-inner{grid-template-columns:1fr 1fr;gap:30px 24px}}
+@media(max-width:900px){.footer-inner{grid-template-columns:1fr 1fr!important;gap:30px 24px}}
 @media(max-width:600px){
   .svc-footer{padding-top:38px}
-  .footer-inner{grid-template-columns:1fr 1fr;gap:26px 20px;padding-bottom:28px}
+  .footer-inner{grid-template-columns:1fr 1fr!important;gap:26px 20px;padding-bottom:28px}
   .footer-inner>div:first-child,.footer-inner .tgd-newsletter{grid-column:1/-1}
   .footer-col a{padding:3px 0;font-size:.9rem}
 }
@@ -461,7 +467,7 @@ body.dm-owners .dm-skills span{border-color:#E8C7AC;background:#fff;color:var(--
           <a class="btn btn-orange btn-lg magnetic" href="https://wa.me/918056620827?text=Hi%20The%20Growth%20Door%2C%20I%20want%20details%20about%20the%20Digital%20Marketing%20Course%20for%20Business%20Owners.%20Please%20share%20batch%20and%20fee%20details." target="_blank" rel="noopener">Enquire on WhatsApp</a>
           <a class="btn btn-white btn-lg" href="/contact/">Contact Us</a>
         </div>
-        <p style="margin-top:18px">Call <a href="tel:+918148823315" style="font-weight:600;color:#fff">+91 81488 23315</a> or WhatsApp <a href="https://wa.me/918056620827?text=Hi%20The%20Growth%20Door%2C%20I%20want%20details%20about%20the%20Digital%20Marketing%20Course%20for%20Business%20Owners.%20Please%20share%20batch%20and%20fee%20details." target="_blank" rel="noopener" style="font-weight:600;color:#fff;text-decoration:underline">+91 80566 20827</a>. Porur, Chennai, Tamil Nadu, India.</p>
+        <p class="cta-contact" style="margin-top:18px">Call <a href="tel:+918148823315" style="font-weight:600;color:#fff">+91 81488 23315</a> or WhatsApp <a href="https://wa.me/918056620827?text=Hi%20The%20Growth%20Door%2C%20I%20want%20details%20about%20the%20Digital%20Marketing%20Course%20for%20Business%20Owners.%20Please%20share%20batch%20and%20fee%20details." target="_blank" rel="noopener" style="font-weight:600;color:#fff;text-decoration:underline">+91 80566 20827</a>. <span class="cta-location">Porur, Chennai, Tamil Nadu, India.</span></p>
       </div>
     </div>
   </section>
@@ -495,7 +501,7 @@ body.dm-owners .dm-skills span{border-color:#E8C7AC;background:#fff;color:var(--
       <a href="/refund-cancellation-policy/">Refund and Cancellation Policy</a>
       <a href="/crm-subscription-terms/">CRM Subscription Terms</a>
     </div>
-  <div class="footer-col tgd-newsletter"><h4>Newsletter</h4><p style="color:#C9C6E8;font-size:.92rem;line-height:1.5">One practical growth tip a month. No spam.</p><form class="tgd-newsletter-form" novalidate><label class="sr-only" for="nl-email">Email address</label><input id="nl-email" name="email" type="email" required placeholder="Your email address" autocomplete="email" style="width:100%;padding:10px 12px;border-radius:8px;border:1px solid #4A4780;background:#23215E;color:#fff;margin:8px 0"><button type="submit" style="background:#F36C2A;color:#fff;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer">Subscribe</button><p class="tgd-newsletter-status" role="status" style="color:#C9C6E8;font-size:.85rem"></p></form><p style="color:#9D99C7;font-size:.8rem;line-height:1.5">By subscribing you agree to receive our newsletter. See our <a href="/privacy.html" style="color:#FFB38A">Privacy Policy</a>. Unsubscribe any time.</p></div></div>
+  <div class="footer-col tgd-newsletter"><h4>Newsletter</h4><p style="color:#C9C6E8;font-size:.92rem;line-height:1.5">One practical growth tip a month. No spam.</p><form class="tgd-newsletter-form" novalidate><label class="sr-only" for="nl-email">Email address</label><input id="nl-email" name="email" type="email" required placeholder="Your email address" autocomplete="email" style="width:100%;padding:10px 12px;border-radius:8px;border:1px solid #4A4780;background:#23215E;color:#fff;margin:8px 0"><button type="submit" style="background:#F36C2A;color:#fff;border:0;padding:10px 18px;border-radius:8px;font-weight:700;cursor:pointer">Subscribe</button><p class="tgd-newsletter-status" role="status" style="color:#C9C6E8;font-size:.85rem"></p></form><p style="color:#9D99C7;font-size:.8rem;line-height:1.5">By subscribing you agree to receive our newsletter. See our <span class="nl-privacy"><a href="/privacy.html" style="color:#FFB38A">Privacy Policy</a>.</span> Unsubscribe any time.</p></div></div>
   <p class="copyright">© 2026 The Growth Door. All rights reserved.</p>
 </footer>
 
