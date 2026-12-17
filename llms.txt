@@ -39,3 +39,14 @@ Area served: Porur, Chennai, Tamil Nadu and online across India.
 - [Blog](https://thegrowthdoor.in/blog/)
 - [Contact](https://thegrowthdoor.in/contact/)
 - [Sitemap](https://thegrowthdoor.in/sitemap.xml)
+
+## AI Automation Services
+- n8n Automation Services: https://thegrowthdoor.in/services/n8n-automation/
+- AI Agent Development: https://thegrowthdoor.in/services/ai-agent-development/
+- Lead Generation Automation: https://thegrowthdoor.in/services/lead-generation-automation/
+- White Label AI Automation: https://thegrowthdoor.in/services/white-label-automation/
+- Case Studies: https://thegrowthdoor.in/case-studies/
+- Free Tools: https://thegrowthdoor.in/free-tools/
+- Beginner Digital Marketing Course: https://thegrowthdoor.in/digital-marketing-course-for-beginners/
+- Advanced Digital Marketing Course: https://thegrowthdoor.in/advanced-digital-marketing-course/
+- Digital Marketing for Business Owners: https://thegrowthdoor.in/digital-marketing-course-for-business-owners/
