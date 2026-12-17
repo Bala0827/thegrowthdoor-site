@@ -2,7 +2,7 @@
 // ROI calculator
 function inr(n){return 'Rs. '+Math.round(n).toLocaleString('en-IN');}
 var calc=document.getElementById('roiCalc');
-if(calc){function run(){var g=function(id){var f=document.getElementById(id),n=parseFloat(f.value),max=parseFloat(f.max);return Math.min(Number.isFinite(max)?max:Infinity,Math.max(0,Number.isFinite(n)?n:0))};
+if(calc){function run(){var g=function(id){return parseFloat(document.getElementById(id).value)||0};
 var emp=g('roiEmp'),hrs=g('roiHrs'),days=g('roiDays'),cost=g('roiCost'),pct=Math.min(100,g('roiPct'))/100,op=g('roiOp'),setup=g('roiSetup');
 var saved=emp*hrs*days*pct,gross=saved*cost,net=gross-op,pay=net>0&&setup>0?(setup/net):0;
 document.getElementById('roiOut').innerHTML='<p>Estimated time saved</p><p class="big">'+Math.round(saved)+' hours / month</p><p>'+Math.round(saved*12)+' hours / year. Gross time value '+inr(gross)+'/month. Net potential value '+inr(net)+'/month ('+inr(net*12)+'/year).</p>'+(pay?'<p>Estimated payback: '+pay.toFixed(1)+' months.</p>':'<p>Payback cannot be estimated from these inputs.</p>')+'<p><small>Estimate only. Time saved is not guaranteed cash savings.</small></p>';}
