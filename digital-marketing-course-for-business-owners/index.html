@@ -157,6 +157,39 @@
   ]
 }
 </script>
+
+<style id="dm-premium">
+body{background:#F7F7FC}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(243,108,42,.45),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(74,71,201,.55),transparent 60%),linear-gradient(135deg,#12113B,#1A194D 55%,#26236B)!important;padding:64px 0 72px!important}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid!important;grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr)!important;gap:48px!important;align-items:center!important}
+.eyebrow{display:inline-flex;padding:8px 14px;border:1px solid rgba(255,179,138,.55);border-radius:999px;background:rgba(243,108,42,.14);color:#FFB38A!important;letter-spacing:.14em}
+.hero h1{font-size:clamp(2.5rem,5vw,4.3rem)!important;line-height:1.04!important;letter-spacing:-.025em}
+.hero-sub{font-size:1.13rem!important;line-height:1.75!important;color:#D9D7F2!important;max-width:680px}
+.hero-ctas .btn{border-radius:999px!important;padding:16px 28px!important;box-shadow:0 14px 34px rgba(243,108,42,.32)}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px;padding:0!important;list-style:none}
+.hero-points li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:9px 14px;color:#fff;font-size:.92rem}
+.dm-panel{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.24);border-radius:28px;padding:28px;color:#fff;backdrop-filter:blur(14px);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.dm-panel small{letter-spacing:.16em;text-transform:uppercase;color:#FFB38A;font-weight:800}
+.dm-fee{font-size:2.6rem;font-weight:800;line-height:1;margin:14px 0 6px}
+.dm-fee span{font-size:1rem;color:#C9C6E8;font-weight:600}
+.dm-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.dm-stats div{background:rgba(10,9,45,.42);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 8px;text-align:center}
+.dm-stats b{display:block;font-size:1.35rem}.dm-stats span{font-size:.78rem;color:#C9C6E8}
+.dm-skills{display:flex;flex-wrap:wrap;gap:8px}.dm-skills span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 11px;font-size:.82rem;background:rgba(255,255,255,.07)}
+.dm-note{margin:20px 0 0;color:#D9D7F2;line-height:1.6;font-size:.94rem}
+.section{padding:72px 0!important}.section h2{font-size:clamp(1.9rem,3.4vw,2.7rem)!important;letter-spacing:-.02em;color:#17164A;position:relative;padding-top:18px}
+.section h2:before{content:"";position:absolute;top:0;left:0;width:58px;height:5px;border-radius:99px;background:linear-gradient(90deg,#F36C2A,#FFB38A)}
+.section-sub{font-size:1.05rem;line-height:1.7;color:#55536E}
+.card{border:1px solid #E6E4F5!important;border-radius:22px!important;padding:28px!important;background:#fff!important;box-shadow:0 10px 30px rgba(26,25,77,.06)!important;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:#FFB38A!important;box-shadow:0 22px 44px rgba(26,25,77,.13)!important}
+.card h3{color:#1A194D;line-height:1.35}.card p{line-height:1.7;color:#55536E}
+.faq-item{background:#fff;border:1px solid #E6E4F5!important;border-radius:18px!important;padding:20px 24px!important;margin:12px 0!important;box-shadow:0 8px 24px rgba(26,25,77,.05)}
+.faq-item summary{font-weight:700;color:#1A194D;cursor:pointer}
+.cta-band{background:radial-gradient(600px 300px at 90% 0,rgba(243,108,42,.5),transparent 60%),linear-gradient(135deg,#17164A,#2A2780)!important;border-radius:30px!important;padding:52px!important;box-shadow:0 28px 60px rgba(26,25,77,.28)}
+@media(max-width:900px){.hero{padding:42px 0 52px!important}.hero-grid{grid-template-columns:1fr!important;gap:30px!important}.hero h1{font-size:2.55rem!important}.dm-panel{padding:24px}.section{padding:52px 0!important}.cta-band{padding:34px 24px!important}.hero-ctas .btn{width:100%;text-align:center;justify-content:center}}
+</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -272,6 +305,7 @@
           <li>Fee Rs. 12,999, own business implementation</li>
         </ul>
         </div>
+<aside class="dm-panel hero-anim" aria-label="Course summary"><small>Business Owner Track · Growmo Academy</small><div class="dm-fee">Rs. 12,999 <span>course fee</span></div><p class="dm-note">Live online in Tamil, practical labs in every module, AI workflows inside the subjects.</p><div class="dm-stats"><div><b>6</b><span>Sessions</span></div><div><b>3</b><span>Weekends</span></div><div><b>Live</b><span>Online Tamil</span></div></div><div class="dm-skills"><span>Lead Generation</span><span>WhatsApp System</span><span>Google Presence</span><span>Ads</span><span>Reviews</span><span>Growth Dashboard</span></div><p class="dm-note">Batch dates and seat availability shared on enquiry.</p></aside>
       </div>
     </div>
   </section>
