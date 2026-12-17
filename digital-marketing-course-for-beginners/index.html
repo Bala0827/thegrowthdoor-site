@@ -211,8 +211,58 @@ body{background:#F7F7FC}
 .cta-band{background:radial-gradient(600px 300px at 90% 0,rgba(243,108,42,.5),transparent 60%),linear-gradient(135deg,#17164A,#2A2780)!important;border-radius:30px!important;padding:52px!important;box-shadow:0 28px 60px rgba(26,25,77,.28)}
 @media(max-width:900px){.hero{padding:42px 0 52px!important}.hero-grid{grid-template-columns:1fr!important;gap:30px!important}.hero h1{font-size:2.55rem!important}.dm-panel{padding:24px}.section{padding:52px 0!important}.cta-band{padding:34px 24px!important}.hero-ctas .btn{width:100%;text-align:center;justify-content:center}}
 </style>
+
+<style id="dm-premium-v2">
+:root{--navy:#1A194D;--orange:#F36C2A}
+html{scroll-behavior:smooth}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}@media(max-width:900px){.grid{grid-template-columns:1fr}}.dm-tools{max-width:1180px;margin:0 auto 28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.dm-search{flex:1;min-width:220px;padding:15px 18px;border-radius:999px;border:1px solid #DCD9F2;font:inherit;background:#fff;box-shadow:0 10px 28px rgba(26,25,77,.07)}
+.dm-chip{border:1px solid #DCD9F2;background:#fff;border-radius:999px;padding:11px 16px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+.dm-chip.active{background:var(--navy);color:#fff}
+.dm-progress{height:8px;background:#E8E6F7;border-radius:99px;overflow:hidden;margin:0 auto 30px;max-width:1180px}
+.dm-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),#FFB38A);transition:width .5s}
+.card.dm-module{cursor:pointer;position:relative}
+.card.dm-module:after{content:"Tap to explore +";display:block;margin-top:16px;color:var(--orange);font-weight:800;font-size:.86rem}
+.card.dm-module.open{outline:2px solid #FFB38A;background:linear-gradient(160deg,#fff,#FFF4EC)!important}
+.card.dm-module.open:after{content:"Explored ✓"}
+.card.dm-hidden{display:none!important}
+.dm-compare{overflow-x:auto;background:#fff;border:1px solid #E6E4F5;border-radius:26px;box-shadow:0 22px 50px rgba(26,25,77,.09)}
+.dm-compare table{width:100%;border-collapse:collapse;min-width:760px}
+.dm-compare th,.dm-compare td{padding:20px;text-align:left;border-bottom:1px solid #EEEAF8;line-height:1.55}
+.dm-compare th{background:var(--navy);color:#fff}.dm-compare td:first-child{font-weight:800;color:var(--navy)}
+.dm-compare .current{background:#FFF1E8;font-weight:700}
+.dm-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dm-step{background:#fff;border:1px solid #E6E4F5;border-radius:24px;padding:26px;box-shadow:0 14px 34px rgba(26,25,77,.07)}
+.dm-step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--orange),#FF9A5C);color:#fff;font-size:1.15rem;margin-bottom:16px}
+.dm-sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:60;display:flex;gap:10px;align-items:center;background:rgba(18,17,59,.94);color:#fff;padding:10px 12px 10px 20px;border-radius:999px;box-shadow:0 22px 50px rgba(0,0,0,.32);backdrop-filter:blur(12px);max-width:calc(100vw - 28px)}
+.dm-sticky a{background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:999px;white-space:nowrap}
+.dm-sticky span{white-space:nowrap;font-weight:700}
+@media(max-width:760px){.dm-steps{grid-template-columns:1fr}.dm-sticky span{display:none}.dm-sticky{padding:8px}.dm-sticky a{padding:13px 22px}}
+/* Beginner: bright friendly */
+body.dm-beginner{background:linear-gradient(180deg,#FFF8F1,#F7F7FC 520px)}
+body.dm-beginner .hero{background:radial-gradient(800px 460px at 90% 0,rgba(243,108,42,.28),transparent 60%),linear-gradient(135deg,#FFF7EF,#EEECFF)!important}
+body.dm-beginner .hero h1,body.dm-beginner .hero-sub{color:var(--navy)!important}
+body.dm-beginner .crumb,body.dm-beginner .crumb a{color:#55536E!important}
+body.dm-beginner .hero-points li{background:#fff;color:var(--navy);border-color:#E6E4F5}
+body.dm-beginner .btn-ghost{color:#1A194D!important;border-color:#1A194D!important;background:#fff!important}body.dm-beginner .dm-panel{background:linear-gradient(160deg,#1A194D,#332F8F);border:0}
+/* Advanced: dark tech */
+body.dm-advanced{background:#0D0C2E}
+body.dm-advanced .section h2{color:#fff}body.dm-advanced .section-sub{color:#C9C6E8}
+body.dm-advanced .card{background:linear-gradient(160deg,#1D1B57,#14123F)!important;border-color:#37336E!important}
+body.dm-advanced .card h3{color:#fff}body.dm-advanced .card p{color:#C9C6E8}
+body.dm-advanced .faq-item{background:#17164A;border-color:#37336E!important}body.dm-advanced .faq-item summary{color:#fff}body.dm-advanced .faq-item p{color:#C9C6E8}
+body.dm-advanced .dm-step{background:#17164A;border-color:#37336E}body.dm-advanced .dm-step h3{color:#fff}body.dm-advanced .dm-step p{color:#C9C6E8}
+body.dm-advanced .hero{background:radial-gradient(900px 520px at 85% -10%,rgba(124,92,255,.55),transparent 60%),radial-gradient(700px 460px at 0 110%,rgba(243,108,42,.42),transparent 60%),linear-gradient(135deg,#080724,#17164A)!important}
+/* Owners: warm executive */
+body.dm-owners{background:linear-gradient(180deg,#FFF9F0,#F7F3EC 560px)}
+body.dm-owners .hero{background:radial-gradient(850px 500px at 88% 0,rgba(255,179,138,.5),transparent 60%),linear-gradient(135deg,#211B4D,#3A2A63 58%,#6B3A2A)!important}
+body.dm-owners .card{border-radius:18px!important;border-top:4px solid #F3B27A!important}
+body.dm-owners .dm-panel{background:linear-gradient(160deg,rgba(255,248,238,.96),rgba(255,235,218,.9));color:var(--navy);border-color:#FFD9BE}
+body.dm-owners .dm-panel .dm-note{color:#55536E}body.dm-owners .dm-stats div{background:#1A194D}
+body.dm-owners .dm-skills span{border-color:#E8C7AC;background:#fff;color:var(--navy)}
+</style>
 </head>
-<body>
+<body class="dm-beginner">
 <div class="scroll-progress" id="scrollProgress"></div>
 <header class="svc-header">
   <div class="svc-header-inner">
@@ -378,7 +428,16 @@ body{background:#F7F7FC}
       </div>
     </div>
   </section>
-  <section class="section" style="padding-top:0">
+  <section class="section" style="padding-top:0"><div class="container"><h2 class="reveal">Compare the 3 Growmo Academy tracks</h2><p class="section-sub reveal">Choose by your current stage. Every track is live online in Tamil with practical labs and AI workflows.</p><div class="dm-compare reveal"><table><thead><tr><th>Track</th><th>Best for</th><th>Format</th><th>Fee</th><th>Outcome focus</th></tr></thead><tbody>
+<tr data-track="beginner" class="current"><td>Beginner</td><td>Students, freshers, career starters</td><td>11 modules, 6 weekends</td><td>Rs. 4,999</td><td>Foundation, portfolio, career map</td></tr>
+<tr data-track="advanced"><td>Advanced</td><td>Working marketers, freelancers, graduates</td><td>13 modules, 6 weekends</td><td>Rs. 9,999</td><td>Systems, strategy, CRM, AEO and GEO</td></tr>
+<tr data-track="owners"><td>Business Owners</td><td>Owners implementing in their business</td><td>6 sessions, 3 weekends</td><td>Rs. 12,999</td><td>Live systems, leads, 90 day growth plan</td></tr>
+</tbody></table></div></div></section><section class="section" style="padding-top:0"><div class="container"><h2 class="reveal">How enrollment works</h2><p class="section-sub reveal">Simple, honest steps. No pressure, no hidden charges.</p><div class="dm-steps">
+<article class="dm-step reveal"><b>1</b><h3>Enquire on WhatsApp</h3><p>Tell us which track fits your stage and ask for the upcoming batch.</p></article>
+<article class="dm-step reveal"><b>2</b><h3>Confirm fit and fee</h3><p>We confirm batch schedule, seat availability and the exact course fee.</p></article>
+<article class="dm-step reveal"><b>3</b><h3>Join live sessions</h3><p>Learn live online in Tamil and complete a practical lab in every module.</p></article>
+<article class="dm-step reveal"><b>4</b><h3>Build your outcome</h3><p>Finish with portfolio, systems or a growth plan based on your track.</p></article>
+</div></div></section><section class="section" style="padding-top:0">
     <div class="container">
       <h2 class="reveal">Digital Marketing Course for Beginners FAQs</h2>
       <details class="faq-item reveal"><summary>Who is this beginner digital marketing course for?</summary><p>Complete beginners, students, freshers and career starters in Chennai and across Tamil Nadu who want a practical foundation. No prior marketing or coding knowledge is needed.</p></details>
@@ -474,6 +533,27 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     };
   })(document, "script");
+</script>
+
+<script id="dm-premium-js">
+document.addEventListener('DOMContentLoaded',function(){
+ var cards=[].slice.call(document.querySelectorAll('.card')).filter(function(c){return /Module|Session/.test(c.textContent)});
+ cards.forEach(function(c){c.classList.add('dm-module');c.setAttribute('tabindex','0');c.setAttribute('role','button');});
+ var firstH2=[].slice.call(document.querySelectorAll('h2')).find(function(h){return /modules|sessions|learn/i.test(h.textContent)});
+ if(firstH2&&cards.length){
+  var tools=document.createElement('div');tools.className='dm-tools';
+  tools.innerHTML='<input class="dm-search" type="search" placeholder="Search curriculum: SEO, Ads, WhatsApp, AI..." aria-label="Search curriculum"><button class="dm-chip active" data-f="all">All</button><button class="dm-chip" data-f="seo">SEO</button><button class="dm-chip" data-f="ads">Ads</button><button class="dm-chip" data-f="whatsapp">WhatsApp</button><button class="dm-chip" data-f="ai">AI</button>';
+  var prog=document.createElement('div');prog.className='dm-progress';prog.innerHTML='<i></i>';
+  var grid=cards[0].closest('.grid');grid.parentNode.insertBefore(tools,grid);grid.parentNode.insertBefore(prog,grid);
+  function filter(q){cards.forEach(function(c){c.classList.toggle('dm-hidden',!!q&&c.textContent.toLowerCase().indexOf(q)<0)});}
+  tools.querySelector('input').addEventListener('input',function(e){filter(e.target.value.trim().toLowerCase())});
+  tools.querySelectorAll('.dm-chip').forEach(function(b){b.addEventListener('click',function(){tools.querySelectorAll('.dm-chip').forEach(function(x){x.classList.remove('active')});b.classList.add('active');filter(b.dataset.f==='all'?'':b.dataset.f);});});
+ }
+ function update(){var open=document.querySelectorAll('.dm-module.open').length;var bar=document.querySelector('.dm-progress i');if(bar&&cards.length)bar.style.width=(open/cards.length*100)+'%';}
+ cards.forEach(function(c){function t(){c.classList.toggle('open');update();}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});
+ var wa=document.querySelector('.hero-ctas a[href*="wa.me"]');
+ if(wa){var sticky=document.createElement('div');sticky.className='dm-sticky';sticky.innerHTML='<span>Upcoming batch enquiry</span><a target="_blank" rel="noopener" href="'+wa.href+'">Enquire on WhatsApp</a>';document.body.appendChild(sticky);}
+});
 </script>
 </body>
 </html>
