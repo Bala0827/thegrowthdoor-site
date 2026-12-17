@@ -240,6 +240,27 @@ body.dm-owners .dm-panel{background:linear-gradient(160deg,rgba(255,248,238,.96)
 body.dm-owners .dm-panel .dm-note{color:#55536E}body.dm-owners .dm-stats div{background:#1A194D}
 body.dm-owners .dm-skills span{border-color:#E8C7AC;background:#fff;color:var(--navy)}
 </style>
+
+<style id="dm-contrast-footer-fix">
+/* Dark CTA band: heading must stay white (section h2 rule was overriding it) */
+.section .cta-band h2{color:#fff!important;padding-top:0}
+.section .cta-band h2:before{display:none}
+.cta-band p{color:#E6E4FA}
+/* Footer has 4 blocks (brand, Explore, Contact, Newsletter): use 4 columns so
+   Newsletter does not wrap to a second row leaving a large empty area */
+.svc-footer{padding-top:44px}
+.footer-inner{grid-template-columns:1.15fr .75fr .9fr 1.1fr;gap:36px;align-items:start}
+.tgd-newsletter input{box-sizing:border-box}
+.copyright{padding-bottom:24px}
+.dm-sticky,.wa-float{transition:opacity .25s}
+@media(max-width:900px){.footer-inner{grid-template-columns:1fr 1fr;gap:30px 24px}}
+@media(max-width:600px){
+  .svc-footer{padding-top:38px}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:26px 20px;padding-bottom:28px}
+  .footer-inner>div:first-child,.footer-inner .tgd-newsletter{grid-column:1/-1}
+  .footer-col a{padding:3px 0;font-size:.9rem}
+}
+</style>
 </head>
 <body class="dm-owners">
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -535,6 +556,20 @@ document.addEventListener('DOMContentLoaded',function(){
  cards.forEach(function(c){function t(){c.classList.toggle('open');update();}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});
  var wa=document.querySelector('.hero-ctas a[href*="wa.me"]');
  if(wa){var sticky=document.createElement('div');sticky.className='dm-sticky';sticky.innerHTML='<span>Upcoming batch enquiry</span><a target="_blank" rel="noopener" href="'+wa.href+'">Enquire on WhatsApp</a>';document.body.appendChild(sticky);}
+});
+</script>
+
+<script id="dm-footer-sticky-fix">
+document.addEventListener('DOMContentLoaded',function(){
+  var footer=document.querySelector('.svc-footer');
+  if(!footer||!('IntersectionObserver' in window))return;
+  new IntersectionObserver(function(entries){
+    var hide=entries[0].isIntersecting;
+    document.querySelectorAll('.dm-sticky,.wa-float').forEach(function(el){
+      el.style.opacity=hide?'0':'';
+      el.style.pointerEvents=hide?'none':'';
+    });
+  },{threshold:0.12}).observe(footer);
 });
 </script>
 </body>
