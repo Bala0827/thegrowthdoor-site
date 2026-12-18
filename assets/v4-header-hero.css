@@ -110,8 +110,8 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 /* V4 Interactive AI Hero on Homepage */
 .v4-hero {
   position: relative;
-  min-height: 92vh;
-  padding: 132px 0 76px;
+  min-height: 100svh;
+  padding: 168px 0 120px;
   background: radial-gradient(ellipse 80% 60% at 75% 15%, rgba(243, 108, 42, 0.11), transparent 60%),
               radial-gradient(ellipse 70% 70% at 15% 20%, rgba(26, 25, 77, 0.08), transparent 65%),
               linear-gradient(180deg, #FFFFFF 0%, var(--v4-ice) 100%);
