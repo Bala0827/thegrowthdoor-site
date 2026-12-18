@@ -348,3 +348,8 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 #divisions .v3-card p{color:#5A5E7A;line-height:1.65;position:relative;z-index:1}
 #divisions .v3-card a{margin-top:auto;padding-top:18px;border-top:1px solid rgba(26,25,77,.1);color:#1A194D !important;font-weight:700;text-decoration:none;position:relative;z-index:1}
 .div-flow span{background:#F2F5FF;border-color:rgba(26,25,77,.12);color:#1A194D}
+#divisions .v3-card{min-height:0;padding:26px}
+#divisions h3{margin:18px 0 10px}
+#divisions .v3-card a{margin-top:18px}
+#divisions .v3-grid{align-items:start}
+#divisions .v3-grid{align-items:stretch}
