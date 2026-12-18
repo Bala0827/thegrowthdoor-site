@@ -305,3 +305,9 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .find-a strong{color:#1A194D;font-size:1.1rem}.find-a span{color:#5A5E7A}.find-a em{color:#F36C2A;font-style:normal;font-weight:700;font-size:.85rem}
 .find-note{margin:14px 0 0;color:#5A5E7A;font-weight:600}
 @media(max-width:900px){.find-card{grid-template-columns:1fr;padding:26px}}
+.gmock{padding:20px}
+.g-top{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.g-logo{font:600 1.35rem Arial,sans-serif;letter-spacing:-.02em}
+.g-logo b{font-weight:600}.g-b{color:#4285F4}.g-r{color:#EA4335}.g-y{color:#FBBC05}.g-g{color:#34A853}
+.g-search{flex:1;border:1px solid #dfe1e5;border-radius:999px;padding:10px 18px;color:#202124;font-size:.95rem;box-shadow:0 1px 6px rgba(32,33,36,.12);white-space:nowrap;overflow:hidden}
+.g-ai-label{font:700 .8rem Arial,sans-serif;color:#5f6368;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
