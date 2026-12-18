@@ -353,3 +353,7 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 #divisions .v3-card a{margin-top:18px}
 #divisions .v3-grid{align-items:start}
 #divisions .v3-grid{align-items:stretch}
+#faq .faq-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:none}
+#faq .faq-item{background:rgba(255,255,255,.75);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:18px;padding:22px}
+@media(max-width:900px){#faq .faq-list{grid-template-columns:1fr}}
+#faq .faq-item{opacity:1 !important;transform:none !important}
