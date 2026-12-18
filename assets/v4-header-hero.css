@@ -361,3 +361,5 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 #faq .faq-item{opacity:1 !important;transform:none !important}
 #faq .faq-item{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 10px 28px rgba(26,25,77,.07)}
 #faq .faq-item summary{color:#1A194D}
+
+@media(max-width:900px){#divisions .v3-grid{grid-template-columns:1fr}}
