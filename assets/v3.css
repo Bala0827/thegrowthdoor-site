@@ -4,8 +4,16 @@ body{background:#fff!important}
 .svc-header-inner{max-width:1280px!important;gap:14px}
 .svc-nav{gap:15px!important;flex-wrap:nowrap!important;align-items:center}
 .svc-nav>a,.svc-nav .nav-drop>a{font-size:.88rem!important;white-space:nowrap}
-.svc-nav .dropdown{width:340px}
+/* Dropdown menus (Bala, 2026-12-18): one clean column, two columns when many items. */
+.svc-nav .dropdown{width:340px;max-width:94vw;padding:14px;border-radius:18px;box-shadow:0 28px 60px rgba(18,26,54,.24)}
 .svc-nav .dropdown.wide{width:620px}
+.svc-nav .drop-cols{display:block}
+.svc-nav .drop-group h5{margin:2px 0 8px;padding:0 12px;font-size:.68rem;letter-spacing:.14em}
+.svc-nav .dropdown a{padding:10px 12px;border-radius:10px;line-height:1.35;white-space:nowrap;transition:background .15s ease,color .15s ease,transform .15s ease}
+.svc-nav .dropdown a:hover{transform:translateX(2px)}
+.svc-nav .dropdown:has(.drop-group a:nth-of-type(7)){width:600px}
+.svc-nav .dropdown:has(.drop-group a:nth-of-type(7)) .drop-group{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:2px}
+.svc-nav .dropdown:has(.drop-group a:nth-of-type(7)) .drop-group h5{grid-column:1/-1}
 .header-cta{white-space:nowrap;padding:9px 16px!important;font-size:.88rem}
 @media(max-width:1180px){.svc-nav{display:none!important}.menu-toggle{display:inline-flex!important}.header-cta{display:none!important}}
 .mobile-nav details{border-bottom:1px solid rgba(255,255,255,.08)}
