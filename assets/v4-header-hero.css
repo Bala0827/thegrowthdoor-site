@@ -311,3 +311,18 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .g-logo b{font-weight:600}.g-b{color:#4285F4}.g-r{color:#EA4335}.g-y{color:#FBBC05}.g-g{color:#34A853}
 .g-search{flex:1;border:1px solid #dfe1e5;border-radius:999px;padding:10px 18px;color:#202124;font-size:.95rem;box-shadow:0 1px 6px rgba(32,33,36,.12);white-space:nowrap;overflow:hidden}
 .g-ai-label{font:700 .8rem Arial,sans-serif;color:#5f6368;letter-spacing:.04em;text-transform:uppercase;margin:0 0 10px}
+
+/* Divisions bento */
+#divisions .v3-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px}
+#divisions .v3-card{border-radius:22px;padding:28px;border:1px solid rgba(26,25,77,.08);background:#F8FAFF;transition:.25s}
+#divisions .v3-card:hover{transform:translateY(-5px);border-color:#F36C2A;box-shadow:0 20px 45px rgba(26,25,77,.12)}
+#divisions .v3-card:first-child{grid-row:span 2;background:linear-gradient(155deg,#1A194D,#2A2778);color:#fff;display:flex;flex-direction:column;justify-content:center}
+#divisions .v3-card:first-child h3{color:#fff;font-size:2rem;line-height:1.2}
+#divisions .v3-card:first-child p{color:rgba(255,255,255,.82);font-size:1.05rem}
+#divisions .v3-card:first-child .v3-tag{background:#F36C2A;color:#fff}
+#divisions .v3-card:first-child a{color:#FFB27A;font-weight:700}
+#divisions .v3-tag{display:inline-block;background:#EEF1FF;color:#1A194D;font:700 .75rem 'Plus Jakarta Sans',sans-serif;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+#divisions h3{color:#1A194D}
+@media(max-width:900px){#divisions .v3-grid{grid-template-columns:1fr}}
+#divisions .v3-card:first-child .v3-tag{align-self:flex-start}
+#divisions .v3-card:last-child{grid-column:span 2}
