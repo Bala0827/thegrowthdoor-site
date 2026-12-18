@@ -286,3 +286,10 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .frame-products .prod-feats li{color:#141528}
 .frame-products .prod-price{color:#1A194D;font-weight:700}
 @media(max-width:900px){.frame-products .prod-card{grid-template-columns:1fr;min-height:0}}
+.frame-products .prod-card{align-content:start;row-gap:14px;min-height:0}
+.frame-products .prod-card h3{margin:0}
+.frame-products .prod-desc{margin:0}
+.frame-products .prod-feats{margin:0;display:grid;gap:10px}
+.frame-products .prod-price{margin:6px 0 0}
+.frame-products .svc-actions{margin-top:8px}
+.frame-products .svc-kicker{margin:0}
