@@ -97,3 +97,40 @@ window.addEventListener("DOMContentLoaded", function(){
     setInterval(function(){ activeNodeIdx = (activeNodeIdx + 1) % 3; renderScenario(currentScen); }, 2200);
   }
 });
+
+window.addEventListener("DOMContentLoaded", function(){
+  if (window.Lenis && window.gsap && window.ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+    var lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+    lenis.on("scroll", ScrollTrigger.update);
+    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+
+    var words = document.querySelectorAll(".v4-scrub-word");
+    if (words.length) {
+      ScrollTrigger.create({
+        trigger: ".v4-statement",
+        start: "top 75%",
+        end: "bottom 55%",
+        scrub: true,
+        onUpdate: function(self) {
+          var litCount = Math.floor(self.progress * words.length);
+          words.forEach(function(w, idx){
+            if (idx <= litCount) w.classList.add(w.dataset.accent ? "lit-orange" : "lit");
+            else w.classList.remove("lit", "lit-orange");
+          });
+        }
+      });
+    }
+    if (document.querySelector(".v4-atmos-grid")) {
+      gsap.from(".v4-atmos-card", {
+        scrollTrigger: { trigger: ".v4-atmos-grid", start: "top 82%" },
+        y: 26, duration: 0.65, stagger: 0.12, ease: "power2.out", clearProps: "transform"
+      });
+    }
+  } else {
+    document.querySelectorAll(".v4-scrub-word").forEach(function(w){
+      w.classList.add(w.dataset.accent ? "lit-orange" : "lit");
+    });
+  }
+});
