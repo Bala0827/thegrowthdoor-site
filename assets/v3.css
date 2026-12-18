@@ -119,3 +119,16 @@ main>section.section h2{letter-spacing:-.02em}
 main>section.section .card,main>section.section .v3-card{border-radius:20px;box-shadow:0 14px 34px rgba(26,25,77,.10);transition:transform .2s ease,box-shadow .2s ease}
 main>section.section .card:hover,main>section.section .v3-card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(26,25,77,.16)}
 main>section.section .price-card,main>section.section .fee-card{border:2px solid var(--v3-orange);box-shadow:0 24px 50px rgba(243,108,42,.22)}
+/* Section images (Bala, 2026-12-18): images in body sections too, not only hero. */
+.section-img{margin:26px 0 34px;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(26,25,77,.18)}
+.section-img img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:700px){.section-img img{aspect-ratio:4/3}}
+/* FAQ design (Bala, 2026-12-18): no plain wall of text. */
+.aeo-faq{max-width:980px;margin:0 auto;padding:72px 24px}
+.aeo-faq h2{color:var(--v3-navy);font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-.02em;margin-bottom:34px;position:relative;padding-top:18px}
+.aeo-faq h2:before{content:"";position:absolute;top:0;left:0;width:58px;height:5px;border-radius:99px;background:linear-gradient(90deg,#F36C2A,#FFB38A)}
+.aeo-faq h3{background:#fff;border:1px solid var(--v3-line);border-bottom:0;border-radius:18px 18px 0 0;padding:22px 26px 6px;color:var(--v3-navy);font-size:1.08rem;margin-top:18px;box-shadow:0 10px 26px rgba(26,25,77,.06)}
+.aeo-faq h3+p{background:#fff;border:1px solid var(--v3-line);border-top:0;border-radius:0 0 18px 18px;padding:6px 26px 24px;color:var(--v3-muted);line-height:1.75;box-shadow:0 14px 30px rgba(26,25,77,.07)}
+.faq-item{background:#fff;border:1px solid var(--v3-line);border-radius:18px;padding:22px 26px;margin-bottom:16px;box-shadow:0 12px 28px rgba(26,25,77,.07)}
+.faq-item h3{color:var(--v3-navy);margin-bottom:8px}
+.faq-item p{color:var(--v3-muted);line-height:1.75}
