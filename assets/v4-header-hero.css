@@ -326,3 +326,13 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 @media(max-width:900px){#divisions .v3-grid{grid-template-columns:1fr}}
 #divisions .v3-card:first-child .v3-tag{align-self:flex-start}
 #divisions .v3-card:last-child{grid-column:span 2}
+#divisions{background:linear-gradient(135deg,#FFF3EA,#F2F5FF 55%,#E8EEFF) !important;border-radius:36px;margin:24px auto;max-width:1320px;padding:56px 0}
+#divisions .v3-card{background:rgba(255,255,255,.55) !important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.75);box-shadow:0 18px 40px rgba(26,25,77,.10)}
+#divisions .v3-card:first-child{background:linear-gradient(155deg,rgba(26,25,77,.92),rgba(42,39,120,.88)) !important;justify-content:flex-start;padding:32px}
+#divisions .v3-card:first-child h3{font-size:1.7rem}
+.div-flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0}
+.div-flow span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);color:#fff;padding:8px 14px;border-radius:999px;font:600 .85rem 'Plus Jakarta Sans',sans-serif}
+.div-flow i{color:#FFB27A;font-style:normal}
+#divisions .v3-grid{grid-template-columns:1fr 1fr 1fr}
+#divisions .v3-card:first-child{grid-row:auto}
+#divisions .v3-card:last-child{grid-column:auto}
