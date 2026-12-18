@@ -265,22 +265,24 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .v4-arrow { width: 34px; height: 34px; border-radius: 50%; background: var(--v4-ice); color: var(--v4-orange); display: inline-flex; align-items: center; justify-content: center; transition: all 0.25s; }
 .v4-atmos-card:hover .v4-arrow { background: var(--v4-orange); color: #fff; transform: translate(2px, -2px); }
 
-/* SaaS showcase dark panel with tabs */
-.frame-products{background:linear-gradient(160deg,#101235,#1A194D 60%,#23206B) !important;border-radius:36px;margin:24px auto;max-width:1320px;padding:72px 0;color:#fff;overflow:hidden;position:relative}
-.frame-products .frame-head h2,.frame-products .frame-head p{color:#fff !important}
-.frame-products .frame-head p{opacity:.75}
-.saas-tabs{display:flex;gap:10px;justify-content:center;margin:36px 0 28px;flex-wrap:wrap}
-.saas-tab{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;padding:12px 26px;border-radius:999px;font:600 .95rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.25s}
-.saas-tab.active{background:#F36C2A;border-color:#F36C2A;box-shadow:0 10px 28px rgba(243,108,42,.4)}
+
+/* SaaS premium white shrink showcase: left image right content same height */
+.frame-products{background:#fff !important;padding:56px 0 !important}
+.frame-products .frame-head h2{color:#1A194D !important;font-size:2.4rem !important}
+.frame-products .frame-head p{display:none}
+.saas-tabs{display:flex;gap:10px;justify-content:center;margin:28px 0 24px}
+.saas-tab{border:1px solid rgba(26,25,77,.18);background:#F2F5FF;color:#1A194D;padding:11px 26px;border-radius:999px;font:600 .95rem 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.saas-tab.active{background:#F36C2A;border-color:#F36C2A;color:#fff;box-shadow:0 10px 26px rgba(243,108,42,.35)}
 .frame-products .prod-grid{display:block}
-.frame-products .prod-card{display:none;background:rgba(255,255,255,.04) !important;border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:36px;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.frame-products .prod-card.saas-active{display:grid;animation:saasIn .5s ease}
-@keyframes saasIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.frame-products .prod-card h3{color:#fff;font-size:1.9rem;line-height:1.2}
-.frame-products .prod-desc{color:rgba(255,255,255,.78)}
-.frame-products .prod-feats li{color:rgba(255,255,255,.9)}
-.frame-products .prod-price{color:#FFB27A;font-size:1.05rem}
-.frame-products .prod-mock{border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
-@media(max-width:900px){.frame-products .prod-card{grid-template-columns:1fr;padding:22px}.frame-products{border-radius:24px;margin:12px}}
-.frame-products .prod-mock{grid-row:1/span 6}
-.frame-products .svc-kicker{color:#FFB27A !important}
+.frame-products .prod-card{display:none;background:#F8FAFF !important;border:1px solid rgba(26,25,77,.08);border-radius:28px;padding:28px;grid-template-columns:1.15fr .85fr;gap:36px;align-items:stretch;min-height:460px}
+.frame-products .prod-card.saas-active{display:grid;animation:saasIn .45s ease}
+@keyframes saasIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.frame-products .prod-mock{grid-row:1/span 6;border-radius:20px;overflow:hidden;box-shadow:0 24px 55px rgba(26,25,77,.16);height:100%}
+.frame-products .prod-mock>div{height:100%}
+.frame-products .svc-kicker{color:#F36C2A !important}
+.frame-products .prod-card h3{color:#1A194D !important;font-size:1.8rem;line-height:1.2;margin:0}
+.frame-products .prod-desc{color:#5A5E7A;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.frame-products .prod-feats li:nth-child(n+4){display:none}
+.frame-products .prod-feats li{color:#141528}
+.frame-products .prod-price{color:#1A194D;font-weight:700}
+@media(max-width:900px){.frame-products .prod-card{grid-template-columns:1fr;min-height:0}}
