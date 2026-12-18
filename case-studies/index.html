@@ -309,8 +309,6 @@ document.addEventListener('DOMContentLoaded',function(){
  }
  function update(){var open=document.querySelectorAll('.dm-module.open').length;var bar=document.querySelector('.dm-progress i');if(bar&&cards.length)bar.style.width=(open/cards.length*100)+'%';}
  cards.forEach(function(c){function t(){c.classList.toggle('open');update();}c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});
- var wa=document.querySelector('.hero-ctas a[href*="wa.me"]');
- if(wa){var sticky=document.createElement('div');sticky.className='dm-sticky';sticky.innerHTML='<span>n8n automation enquiry</span><a target="_blank" rel="noopener" href="'+wa.href+'">Enquire on WhatsApp</a>';document.body.appendChild(sticky);}
 });
 </script>
 
