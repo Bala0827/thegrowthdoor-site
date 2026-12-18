@@ -99,12 +99,8 @@ window.addEventListener("DOMContentLoaded", function(){
 });
 
 window.addEventListener("DOMContentLoaded", function(){
-  if (window.Lenis && window.gsap && window.ScrollTrigger) {
+  if (window.gsap && window.ScrollTrigger) {
     gsap.registerPlugin(ScrollTrigger);
-    var lenis = new Lenis({ duration: 1.1, smoothWheel: true });
-    lenis.on("scroll", ScrollTrigger.update);
-    gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
-    gsap.ticker.lagSmoothing(0);
 
     var words = document.querySelectorAll(".v4-scrub-word");
     if (words.length) {

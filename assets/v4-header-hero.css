@@ -1,3 +1,4 @@
+html { scroll-behavior: auto !important; }
 /* V4 Floating Glass Header + Interactive AI Hero (2026-12-18) */
 :root {
   --v4-navy: #1A194D;
