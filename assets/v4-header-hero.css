@@ -47,8 +47,9 @@ header.svc-header .brand img { height: 32px !important; width: auto !important; 
 header.svc-header .svc-nav { display: flex !important; align-items: center !important; gap: 18px !important; }
 header.svc-header .svc-nav .nav-drop > a {
   color: var(--v4-ink) !important;
-  font-weight: 600 !important;
+  font-weight: 500 !important;
   font-size: 0.88rem !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 5px !important;
@@ -74,7 +75,8 @@ header.svc-header .svc-nav .dropdown {
   border-radius: 16px !important;
   box-shadow: 0 24px 60px rgba(26, 25, 77, 0.14) !important;
 }
-header.svc-header .svc-nav .dropdown a { color: var(--v4-ink) !important; }
+header.svc-header .svc-nav .dropdown a { color: var(--v4-ink) !important; font-weight: 500 !important; font-size: 0.88rem !important; font-family: 'Plus Jakarta Sans', sans-serif !important; padding: 9px 12px !important; border-radius: 10px !important; }
+header.svc-header .svc-nav .dropdown .drop-head, header.svc-header .svc-nav .dropdown h4, header.svc-header .svc-nav .dropdown .drop-group h5 { display: none !important; }
 header.svc-header .svc-nav .dropdown a:hover { background: var(--v4-ice) !important; color: var(--v4-navy) !important; }
 header.svc-header .header-cta {
   background: var(--v4-navy) !important;
