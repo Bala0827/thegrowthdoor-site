@@ -93,3 +93,29 @@ main>section.section .cta-band h2,main>section.section .final-cta h2{color:#fff!
 main>section.section .cta-band p{color:#d9d6ff!important}
 main>section .dx-sub,main>section .section-sub{color:var(--v3-muted)!important}
 main>section.dx h2{color:var(--v3-navy)!important}
+/* Footer V4 (Bala reference, 2026-12-18): brand + newsletter top, 6 link columns,
+   contact row, policy row. */
+.svc-footer .footer-inner.footer-v4{display:block!important;max-width:1280px;margin:0 auto;padding:56px 24px 8px}
+.footer-top{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer-top .footer-brand strong{display:block;font-size:1.25rem;margin:14px 0 8px;color:#fff}
+.footer-top .footer-brand p{color:#C9C6E8;margin:4px 0}
+.footer-top .tgd-newsletter{justify-self:end;width:min(460px,100%)}
+.footer-top .tgd-newsletter h4{color:#fff;margin-bottom:8px}
+.footer-top .tgd-newsletter-form{display:flex;gap:10px;align-items:flex-start}
+.footer-top .tgd-newsletter-form input{flex:1}
+.footer-cols{display:grid;grid-template-columns:repeat(6,1fr);gap:28px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer-cols .footer-col h4{color:#fff;margin-bottom:14px;font-size:1rem}
+.footer-cols .footer-col a{display:block;color:#D8D5F2;padding:5px 0;white-space:nowrap}
+.footer-cols .footer-col a:hover{color:#FFB38A}
+.footer-contact,.footer-policy{display:flex;flex-wrap:wrap;gap:14px 36px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer-contact a,.footer-policy a{color:#EDEBFF;font-weight:600}
+.footer-policy a{font-weight:500;color:#C9C6E8}
+@media(max-width:1000px){.footer-cols{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.footer-top{grid-template-columns:1fr}.footer-top .tgd-newsletter{justify-self:start}.footer-cols{grid-template-columns:1fr 1fr}.footer-cols .footer-col a{white-space:normal}}
+/* Section highlight upgrade (Bala, 2026-12-18): sections must look highlighted,
+   not plain. Stronger heading accent, card depth, hover lift, price emphasis. */
+main>section.section{position:relative}
+main>section.section h2{letter-spacing:-.02em}
+main>section.section .card,main>section.section .v3-card{border-radius:20px;box-shadow:0 14px 34px rgba(26,25,77,.10);transition:transform .2s ease,box-shadow .2s ease}
+main>section.section .card:hover,main>section.section .v3-card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(26,25,77,.16)}
+main>section.section .price-card,main>section.section .fee-card{border:2px solid var(--v3-orange);box-shadow:0 24px 50px rgba(243,108,42,.22)}
