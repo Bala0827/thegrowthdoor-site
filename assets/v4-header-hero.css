@@ -264,3 +264,23 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .v4-atmos-foot { position: relative; z-index: 2; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--v4-line); display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 0.88rem; color: var(--v4-navy); }
 .v4-arrow { width: 34px; height: 34px; border-radius: 50%; background: var(--v4-ice); color: var(--v4-orange); display: inline-flex; align-items: center; justify-content: center; transition: all 0.25s; }
 .v4-atmos-card:hover .v4-arrow { background: var(--v4-orange); color: #fff; transform: translate(2px, -2px); }
+
+/* SaaS showcase dark panel with tabs */
+.frame-products{background:linear-gradient(160deg,#101235,#1A194D 60%,#23206B) !important;border-radius:36px;margin:24px auto;max-width:1320px;padding:72px 0;color:#fff;overflow:hidden;position:relative}
+.frame-products .frame-head h2,.frame-products .frame-head p{color:#fff !important}
+.frame-products .frame-head p{opacity:.75}
+.saas-tabs{display:flex;gap:10px;justify-content:center;margin:36px 0 28px;flex-wrap:wrap}
+.saas-tab{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;padding:12px 26px;border-radius:999px;font:600 .95rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.25s}
+.saas-tab.active{background:#F36C2A;border-color:#F36C2A;box-shadow:0 10px 28px rgba(243,108,42,.4)}
+.frame-products .prod-grid{display:block}
+.frame-products .prod-card{display:none;background:rgba(255,255,255,.04) !important;border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:36px;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.frame-products .prod-card.saas-active{display:grid;animation:saasIn .5s ease}
+@keyframes saasIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.frame-products .prod-card h3{color:#fff;font-size:1.9rem;line-height:1.2}
+.frame-products .prod-desc{color:rgba(255,255,255,.78)}
+.frame-products .prod-feats li{color:rgba(255,255,255,.9)}
+.frame-products .prod-price{color:#FFB27A;font-size:1.05rem}
+.frame-products .prod-mock{border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+@media(max-width:900px){.frame-products .prod-card{grid-template-columns:1fr;padding:22px}.frame-products{border-radius:24px;margin:12px}}
+.frame-products .prod-mock{grid-row:1/span 6}
+.frame-products .svc-kicker{color:#FFB27A !important}

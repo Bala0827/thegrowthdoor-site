@@ -146,3 +146,25 @@ window.addEventListener("DOMContentLoaded", function(){
   };
   document.head.appendChild(s);
 })();
+
+/* SaaS showcase tabs */
+(function(){
+  var sec=document.querySelector('.frame-products'); if(!sec) return;
+  var cards=sec.querySelectorAll('.prod-card'); if(cards.length<2) return;
+  var names=['WhatsApp CRM','Growmo CRM'];
+  var tabs=document.createElement('div'); tabs.className='saas-tabs';
+  var timer;
+  function show(i){
+    cards.forEach(function(c,j){c.classList.toggle('saas-active',i===j);});
+    tabs.querySelectorAll('.saas-tab').forEach(function(t,j){t.classList.toggle('active',i===j);});
+  }
+  names.forEach(function(n,i){
+    var b=document.createElement('button'); b.className='saas-tab'; b.textContent=n;
+    b.onclick=function(){clearInterval(timer);show(i);};
+    tabs.appendChild(b);
+  });
+  sec.querySelector('.prod-grid').before(tabs);
+  show(0);
+  var cur=0;
+  timer=setInterval(function(){cur=(cur+1)%cards.length;show(cur);},6000);
+})();
