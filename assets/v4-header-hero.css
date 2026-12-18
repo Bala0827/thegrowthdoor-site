@@ -54,8 +54,14 @@ header.svc-header .svc-nav .nav-drop > a {
 }
 header.svc-header .svc-nav .nav-drop > a::after {
   content: "▾";
-  font-size: 0.68rem;
-  opacity: 0.6;
+  position: static !important;
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  background: none !important;
+  font-size: 0.7rem;
+  line-height: 1;
+  opacity: 0.65;
   transition: transform 0.2s ease;
 }
 header.svc-header .svc-nav .nav-drop:hover > a { color: var(--v4-orange) !important; }
@@ -95,7 +101,8 @@ header.svc-header .mobile-nav {
 }
 
 /* Inner pages top clearance below fixed floating header */
-body:not(.v4-has-hero) main { padding-top: 84px; }
+body:not(.v4-has-hero) { padding-top: 96px !important; }
+body:not(.v4-has-hero) main { padding-top: 0 !important; }
 body:not(.v4-has-hero) main > .hero:first-child,
 body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !important; }
 
