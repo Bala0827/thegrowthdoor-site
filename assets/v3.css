@@ -119,3 +119,60 @@ main>section.section h2{letter-spacing:-.02em}
 main>section.section .card,main>section.section .v3-card{border-radius:20px;box-shadow:0 14px 34px rgba(26,25,77,.10);transition:transform .2s ease,box-shadow .2s ease}
 main>section.section .card:hover,main>section.section .v3-card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(26,25,77,.16)}
 main>section.section .price-card,main>section.section .fee-card{border:2px solid var(--v3-orange);box-shadow:0 24px 50px rgba(243,108,42,.22)}
+/* Section images (Bala, 2026-12-18): images in body sections too, not only hero. */
+.section-img{margin:26px 0 34px;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(26,25,77,.18)}
+.section-img img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
+@media(max-width:700px){.section-img img{aspect-ratio:4/3}}
+/* FAQ design (Bala, 2026-12-18): no plain wall of text. */
+.aeo-faq{max-width:980px;margin:0 auto;padding:72px 24px}
+.aeo-faq h2{color:var(--v3-navy);font-size:clamp(1.9rem,3.4vw,2.7rem);letter-spacing:-.02em;margin-bottom:34px;position:relative;padding-top:18px}
+.aeo-faq h2:before{content:"";position:absolute;top:0;left:0;width:58px;height:5px;border-radius:99px;background:linear-gradient(90deg,#F36C2A,#FFB38A)}
+.aeo-faq h3{background:#fff;border:1px solid var(--v3-line);border-bottom:0;border-radius:18px 18px 0 0;padding:22px 26px 6px;color:var(--v3-navy);font-size:1.08rem;margin-top:18px;box-shadow:0 10px 26px rgba(26,25,77,.06)}
+.aeo-faq h3+p{background:#fff;border:1px solid var(--v3-line);border-top:0;border-radius:0 0 18px 18px;padding:6px 26px 24px;color:var(--v3-muted);line-height:1.75;box-shadow:0 14px 30px rgba(26,25,77,.07)}
+.faq-item{background:#fff;border:1px solid var(--v3-line);border-radius:18px;padding:22px 26px;margin-bottom:16px;box-shadow:0 12px 28px rgba(26,25,77,.07)}
+.faq-item h3{color:var(--v3-navy);margin-bottom:8px}
+.faq-item p{color:var(--v3-muted);line-height:1.75}
+/* Fee layout: image and fee card side by side, aligned heights. */
+.fee-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch;margin-top:10px}
+.fee-img{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(26,25,77,.18);min-height:340px}
+.fee-img img{display:block;width:100%;height:100%;object-fit:cover}
+.fee-layout .fee-card{display:flex;flex-direction:column;justify-content:center;border:2px solid var(--v3-orange)}
+.fee-price{font-size:2.2rem;font-weight:800;color:#FFB38A;margin:10px 0}
+@media(max-width:860px){.fee-layout{grid-template-columns:1fr}.fee-img{min-height:240px}}
+.fee-layout .fee-price{font-size:2.4rem!important;font-weight:800;color:#FFB38A!important;margin:12px 0}
+.fee-points{list-style:none;padding:0;margin:16px 0 22px;color:#D8D5F2;line-height:2}
+.fee-points li:before{content:"✓ ";color:#F36C2A;font-weight:800}
+
+/* Two-column image section: image and content aligned, equal height. */
+.split-img{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:stretch}
+.split-img figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(26,25,77,.18);min-height:360px}
+.split-img figure img{display:block;width:100%;height:100%;object-fit:cover}
+.split-img .split-copy{display:flex;flex-direction:column;justify-content:center}
+.split-img .split-copy h3{color:var(--v3-navy);margin-bottom:12px}
+.split-img .split-copy p{color:var(--v3-muted);line-height:1.8;margin-bottom:14px}
+@media(max-width:860px){.split-img{grid-template-columns:1fr}.split-img figure{min-height:240px}}
+/* Fee Option 2 (Bala approved 2026-12-18): price-first white card + real photo. */
+.fee2-head{text-align:center;max-width:760px;margin:0 auto 40px}
+.fee2-eyebrow{color:#F36C2A;font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem}
+.fee2-head h2{color:var(--v3-navy)}
+.fee2-head .section-sub{margin-left:auto;margin-right:auto}
+.fee2{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch;max-width:1080px;margin:0 auto}
+.fee2-card{background:#fff;border:1px solid var(--v3-line);border-top:6px solid #F36C2A;border-radius:24px;padding:38px;box-shadow:0 24px 50px rgba(26,25,77,.10);display:flex;flex-direction:column}
+.fee2-card h3{color:var(--v3-navy);font-size:1.25rem}
+.fee2-price{font-size:3rem;font-weight:800;color:var(--v3-navy);margin:14px 0}
+.fee2-price span{font-size:1rem;font-weight:600;color:var(--v3-muted)}
+.fee2-card p{color:var(--v3-muted);line-height:1.7}
+.fee2-rows{margin:22px 0}
+.fee2-rows div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--v3-line)}
+.fee2-rows dt{color:var(--v3-muted)}
+.fee2-rows dd{font-weight:700;color:var(--v3-navy);text-align:right}
+.fee2-btn{display:block;text-align:center;margin-top:auto}
+.fee2-img{position:relative;margin:0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(26,25,77,.18);min-height:520px}
+.fee2-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.fee2-chips{position:absolute;left:18px;right:18px;bottom:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fee2-chips span{background:rgba(26,25,77,.55);backdrop-filter:blur(8px);color:#fff;border-radius:14px;padding:12px 14px;font-size:.82rem;line-height:1.35}
+.fee2-chips b{display:block;font-size:1.35rem}
+@media(max-width:860px){.fee2{grid-template-columns:1fr}.fee2-img{min-height:420px}.fee2-card{padding:28px}}
+.who-rows div{padding:16px 0;border-top:1px solid var(--v3-line)}
+.who-rows h4{color:var(--v3-navy);margin-bottom:5px}
+.who-rows p{color:var(--v3-muted);line-height:1.7;margin:0}
