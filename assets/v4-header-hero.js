@@ -130,3 +130,19 @@ window.addEventListener("DOMContentLoaded", function(){
     });
   }
 });
+
+/* Smooth scroll like preview, safe init: no clash with passive scroll handlers */
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var s=document.createElement('script');
+  s.src='https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js';
+  s.onload=function(){
+    try{
+      var lenis=new Lenis({duration:1.15,smoothWheel:true});
+      function raf(t){lenis.raf(t);requestAnimationFrame(raf);}
+      requestAnimationFrame(raf);
+      if(window.ScrollTrigger){lenis.on('scroll',ScrollTrigger.update);}
+    }catch(e){}
+  };
+  document.head.appendChild(s);
+})();
