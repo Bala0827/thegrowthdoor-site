@@ -293,3 +293,15 @@ body:not(.v4-has-hero) main > section.hero:first-child { padding-top: 64px !impo
 .frame-products .prod-price{margin:6px 0 0}
 .frame-products .svc-actions{margin-top:8px}
 .frame-products .svc-kicker{margin:0}
+
+/* Findability highlighted card */
+#findability-strip{padding:40px 0 !important;background:#fff !important}
+.find-card{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:linear-gradient(120deg,#FFF3EA,#F2F5FF);border:1px solid rgba(243,108,42,.25);border-radius:28px;padding:40px;box-shadow:0 24px 55px rgba(26,25,77,.10)}
+.find-pill{display:inline-block;background:#F36C2A;color:#fff;font:700 .75rem 'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.find-left h2{color:#1A194D;font-size:2rem;line-height:1.2;margin:0 0 12px}
+.find-mock{background:#fff;border-radius:20px;padding:24px;box-shadow:0 18px 40px rgba(26,25,77,.14)}
+.find-q{font-weight:700;color:#1A194D;margin:0 0 14px}
+.find-a{background:#F2F5FF;border-left:4px solid #F36C2A;border-radius:12px;padding:16px;display:grid;gap:6px}
+.find-a strong{color:#1A194D;font-size:1.1rem}.find-a span{color:#5A5E7A}.find-a em{color:#F36C2A;font-style:normal;font-weight:700;font-size:.85rem}
+.find-note{margin:14px 0 0;color:#5A5E7A;font-weight:600}
+@media(max-width:900px){.find-card{grid-template-columns:1fr;padding:26px}}
