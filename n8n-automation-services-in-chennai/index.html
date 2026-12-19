@@ -510,8 +510,15 @@ body.n8n-page .dx-log div.on{background:#EAF7EF!important;border-color:#BFE6CC}
 body.n8n-page .dx-time{flex:0 0 auto;background:#1A194D;color:#fff!important;border-radius:999px;padding:3px 11px;font-family:ui-monospace,Menlo,monospace;font-size:.82rem;font-weight:700}
 body.n8n-page .dx-tick{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#1FA85C;color:#fff!important;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
 body.n8n-page .dx .n8n-chips{max-width:920px;margin:22px auto 0;justify-content:center}
-body.n8n-page .pv-workflow-img{max-width:800px;margin:0 auto 28px!important;text-align:center}
-body.n8n-page .pv-workflow-img img{max-width:800px;margin:0 auto}
+body.n8n-page .pv-workflow-img{max-width:640px;margin:0!important;text-align:center}
+body.n8n-page .pv-workflow-img img{max-width:640px;margin:0 auto}
+body.n8n-page .n8n-split{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:center;margin-bottom:36px}
+body.n8n-page .n8n-split .eyebrow{display:inline-block;background:#fff;border:1px solid #E7DEF8;border-radius:999px;padding:8px 16px;box-shadow:0 6px 20px rgba(26,25,77,.08);color:#1A194D!important;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px}
+body.n8n-page .n8n-split h2{margin:0 0 16px}
+body.n8n-page .n8n-split .section-sub{margin:0 0 22px}
+body.n8n-page .n8n-split-ticks{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px;color:#3d3c55;font-weight:600}
+body.n8n-page .n8n-split-ticks li::before{content:"✓";color:#F36C2A;font-weight:900;margin-right:10px}
+@media(max-width:900px){body.n8n-page .n8n-split{grid-template-columns:1fr;gap:26px}body.n8n-page .pv-workflow-img{max-width:100%}}
 @media(max-width:640px){body.n8n-page .dx{padding:44px 0}body.n8n-page .dx-panel{padding:24px 18px}body.n8n-page .dx-log div{padding:10px 12px;gap:9px;font-size:.92rem}body.n8n-page .pv-workflow-img{max-width:100%}}
 /* Process timeline + calculator redesign 2026-12-19 */
 body.n8n-page .pv-process .dm-steps{position:relative;gap:20px;margin-top:38px}
@@ -603,9 +610,21 @@ body.n8n-page .pv-calc-cta{display:block;text-align:center;background:#F36C2A;co
 
   <section class="section">
     <div class="container">
-      <h2 class="reveal">n8n automation services in Chennai, built around your <em class="pv-serif">workflow</em></h2>
-      <p class="section-sub reveal">Start with one high-value workflow, prove it in daily use, then expand. Search or filter the use cases below.</p>
-      <figure class="pv-workflow-img" style="margin:0 0 28px"><img src="/assets/n8n-automation-services-chennai-workflow.webp" alt="n8n automation services in Chennai, connected workflow with WhatsApp, CRM and reporting" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 24px 60px rgba(26,25,77,.14)"><figcaption style="margin-top:10px;color:#5b5a72;font-size:.95rem">One connected workflow: enquiry, n8n routing, WhatsApp, CRM and report.</figcaption></figure><div class="grid grid-3">
+      <div class="n8n-split">
+        <div>
+          <p class="eyebrow reveal">What we build</p>
+          <h2 class="reveal">n8n automation services in Chennai, built around your <em class="pv-serif">workflow</em></h2>
+          <p class="section-sub reveal">Start with one high-value workflow, prove it in daily use, then expand. Search or filter the use cases below.</p>
+          <ul class="n8n-split-ticks reveal">
+            <li>Enquiry to CRM, WhatsApp and report, connected</li>
+            <li>Human approval where it matters</li>
+            <li>Error alerts, not silent failures</li>
+          </ul>
+          <a class="btn btn-orange btn-lg reveal" href="https://wa.me/918056620827?text=Hi%2C%20I%20want%20a%20free%20n8n%20workflow%20audit">Get My Free n8n Workflow Audit</a>
+        </div>
+        <figure class="pv-workflow-img reveal"><img src="/assets/n8n-automation-services-chennai-workflow.webp" alt="n8n automation services in Chennai, connected workflow with WhatsApp, CRM and reporting" width="1600" height="900" loading="lazy" style="width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 24px 60px rgba(26,25,77,.14)"><figcaption style="margin-top:10px;color:#5b5a72;font-size:.95rem">One connected workflow: enquiry, n8n routing, WhatsApp, CRM and report.</figcaption></figure>
+      </div>
+      <div class="grid grid-3">
         <article class="card reveal">
 
 <p style="color:#F36C2A;font-weight:800;margin:0 0 6px">Lead Automation</p><h3>Lead capture and routing</h3><p>Forms, ads and WhatsApp enquiries checked, deduplicated, assigned and alerted instantly. Pairs well with our <a href="/whatsapp-crm/">WhatsApp CRM</a> and <a href="/growmo-crm/">Growmo CRM</a>.</p></article>
