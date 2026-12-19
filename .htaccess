@@ -1,4 +1,4 @@
 # The Growth Door redirects
 RewriteEngine On
 RewriteRule ^services/n8n-automation/?$ https://thegrowthdoor.in/n8n-automation-services-in-chennai/ [R=301,L]
-Redirect 301 /ai-automation/ https://thegrowthdoor.in/ai-automation-services-in-chennai/
+RewriteRule ^ai-automation/?$ https://thegrowthdoor.in/ai-automation-services-in-chennai/ [R=301,L]
