@@ -2661,4 +2661,29 @@ main .wl-final-cta a{color:#ffb287}
 @media(max-width:760px){main section.lg-sec{padding-top:40px!important;padding-bottom:40px!important}main .wl-final-cta{padding:44px 24px!important;border-radius:28px!important}main .lg-wrap{padding-left:20px!important;padding-right:20px!important}}
 </style><script id="wls-form-capture-2026-12-20">
 document.addEventListener('submit',function(e){var f=e.target;if(!f.querySelector('#wls-biz')||f.dataset.wlsCaptured)return;var m=f.querySelector('#wls-msg');m.value=m.value+'\n\nBusiness name: '+f.querySelector('#wls-biz').value+'\nPartner type: '+f.querySelector('#wls-type').value+'\nClients to automate: '+f.querySelector('#wls-clients-auto').value+'\nCurrent monthly clients: '+f.querySelector('#wls-monthly').value+'\nLocation: '+f.querySelector('#wls-loc').value;f.dataset.wlsCaptured='1';},true);
-</script></body></html>
+</script>
+<style id="wls-modal-2026-12-20">
+.wls-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:flex-start;justify-content:center;padding:24px;box-sizing:border-box}
+.wls-modal.open{display:flex}
+.wls-modal-bg{position:absolute;inset:0;background:rgba(18,17,54,.62);backdrop-filter:blur(4px)}
+.wls-modal-box{position:relative;background:#fff;border-radius:26px;max-width:760px;width:100%;max-height:calc(100vh - 48px);overflow:auto;box-shadow:0 34px 90px rgba(18,17,54,.4);padding:8px}
+.wls-modal-box .tgd-enquiry-form{box-shadow:none!important}
+.wls-modal-close{position:sticky;top:8px;float:right;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#1A194D;color:#fff;font-size:20px;cursor:pointer;line-height:1}
+body.wls-modal-open{overflow:hidden}
+@media(max-width:640px){.wls-modal{padding:0}.wls-modal-box{max-width:none;height:100dvh;max-height:100dvh;border-radius:0}}
+</style>
+<div class="wls-modal" id="wls-modal" role="dialog" aria-modal="true" aria-label="Partner application form">
+ <div class="wls-modal-bg" data-wls-close></div>
+ <div class="wls-modal-box"><button class="wls-modal-close" type="button" aria-label="Close" data-wls-close>&times;</button><div id="wls-modal-slot"></div></div>
+</div>
+<script>
+(function(){var modal=document.getElementById('wls-modal'),slot=document.getElementById('wls-modal-slot'),form=document.querySelector('#partner-form form.tgd-enquiry-form'),home=form?form.parentNode:null,next=form?form.nextSibling:null;
+function open(e){if(e)e.preventDefault();if(form&&form.parentNode!==slot)slot.appendChild(form);modal.classList.add('open');document.body.classList.add('wls-modal-open');var f=modal.querySelector('input,select,textarea');if(f)setTimeout(function(){f.focus()},60);}
+function close(){modal.classList.remove('open');document.body.classList.remove('wls-modal-open');if(form&&home)home.insertBefore(form,next);if(location.hash==='#partner-form')history.replaceState(null,'',location.pathname+location.search);}
+document.querySelectorAll('a[href="#partner-form"]').forEach(function(a){a.addEventListener('click',open)});
+modal.querySelectorAll('[data-wls-close]').forEach(function(el){el.addEventListener('click',close)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+if(location.hash==='#partner-form')open();
+})();
+</script>
+</body></html>
