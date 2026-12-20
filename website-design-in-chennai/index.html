@@ -2382,4 +2382,23 @@ html body main .cta-band.cta-band,html body main .pv-cta-box.pv-cta-box,html bod
 @media(prefers-reduced-motion:reduce){.hp-rise{opacity:1;transform:none;transition:none}}
 html body main section.section.section,html body main .dx.dx,html body main section.lg-sec.lg-sec,html body main section.bw-sec.bw-sec,html body main section.pv.pv{background:#fff!important}
 html body main section.section:nth-of-type(even),html body main section.lg-sec.alt,html body main section.bw-sec.alt,html body main section.pv.pv-lav{background:linear-gradient(180deg,#fff 0%,#F2F5FF 100%)!important}
-</style></body></html>
+</style><style id="entrance-anim-2026-12-20">
+html.anim-ready [data-anim]{opacity:0!important;transition:opacity .85s cubic-bezier(.22,.61,.36,1),transform .85s cubic-bezier(.22,.61,.36,1)!important;will-change:opacity,transform}
+html.anim-ready [data-anim="up"]{transform:translateY(34px)!important}
+html.anim-ready [data-anim="down"]{transform:translateY(-24px)!important}
+html.anim-ready [data-anim="left"]{transform:translateX(-42px)!important}
+html.anim-ready [data-anim="right"]{transform:translateX(42px)!important}
+html.anim-ready [data-anim].anim-in{opacity:1!important;transform:none!important}
+@media(prefers-reduced-motion:reduce){html.anim-ready [data-anim]{opacity:1!important;transform:none!important;transition:none!important}}
+</style>
+<script id="entrance-anim-js-2026-12-20">(function(){try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('anim-ready');var sel='main h1,main h2,main h3,main p,main img,main article,main .card,main .pv-card,main .lg-card,main .bw-card,main .hp-card,main .pv-step,main .lg-log-row,main .pv-sim,main .bw-browser,main form,main .pv-stat,main .lg-box,main .bw-box';var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return e.offsetParent!==null||e.getBoundingClientRect().height>0});els.forEach(function(e,i){var r=e.getBoundingClientRect();var dir='up';if(e.tagName==='H3')dir='down';else if(e.tagName==='IMG'||e.matches('article,.card,.pv-card,.lg-card,.bw-card,.hp-card,.pv-sim,.bw-browser,form'))dir=(r.left+r.width/2<innerWidth/2?'left':'right');e.setAttribute('data-anim',dir);e.style.transitionDelay=((i%6)*90)+'ms'});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('anim-in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)});setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('anim-in')})},4000)}catch(err){document.documentElement.classList.remove('anim-ready')}})();</script><style id="form-balance-2026-12-20">
+section#enquiry .lg-wrap,section#enquiry .bw-wrap,.lg-wrap:has(.tgd-enquiry-form),.bw-wrap:has(.tgd-enquiry-form),.container:has(.tgd-enquiry-form){align-items:center!important}
+.tgd-enquiry-form input,.tgd-enquiry-form select{padding:11px 14px!important;margin-bottom:10px!important}
+.tgd-enquiry-form textarea{min-height:92px!important;padding:11px 14px!important;margin-bottom:10px!important}
+.tgd-enquiry-form label{margin:6px 0 5px!important}
+.form-trust{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.form-trust div{background:#F2F5FF;border:1px solid rgba(26,25,77,.1);border-radius:18px;padding:18px;font-family:Poppins,sans-serif}
+.form-trust b{display:block;color:#1A194D;margin-bottom:6px}.form-trust span{color:#5A5E7A;line-height:1.55;font-size:.94rem}
+@media(max-width:760px){.form-trust{grid-template-columns:1fr}}
+</style>
+<script id="form-balance-js-2026-12-20">(function(){var f=document.querySelector('.tgd-enquiry-form');var sec=f?f.closest('section'):document.querySelector('section#enquiry');if(!sec||sec.querySelector('.form-trust'))return;var wrap=sec.querySelector('.lg-wrap,.bw-wrap,.pv-wrap,.container');if(!wrap||!wrap.children.length)return;var left=wrap.children[0];var d=document.createElement('div');d.className='form-trust';d.innerHTML='<div><b>Exact scope first</b><span>We reply with the right plan and clear next steps.</span></div><div><b>Talk your way</b><span>WhatsApp, call or form. Choose what is easiest.</span></div><div><b>Human review</b><span>Your enquiry is read by our team, not left in a queue.</span></div><div><b>No obligation</b><span>Understand the fit and cost before you commit.</span></div>';left.appendChild(d)})();</script></body></html>
