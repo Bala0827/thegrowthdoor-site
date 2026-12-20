@@ -2234,15 +2234,56 @@ body{background:#FFF9F4!important;color:#3D3B63}
 .wa-table{table-layout:fixed;width:100%} .svc-header .header-cta{background:#1A194D!important;color:#fff!important;box-shadow:none!important} .wa-table th,.wa-table td{overflow-wrap:break-word}
 @media(max-width:760px){.wa-hero{padding:96px 0 56px!important} .wa-ctas{flex-direction:column;gap:14px} .wa-ctas a{text-align:center} .lg-sec{padding:52px 0} .wa-table th,.wa-table td{padding:12px 10px!important;font-size:14px}}
 </style>
-<style id="wa-real-ui">
-.ui-crop{position:relative;overflow:hidden;border-radius:22px;background:#fff;border:1px solid #F1E4F8;box-shadow:0 24px 60px rgba(26,25,77,.12)}
-.ui-crop img{position:absolute;max-width:none}
-.ui-blur{position:absolute;background:rgba(255,255,255,.25);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border-radius:8px}
-.wa-tabs{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 20px}
-.wa-tab{border:1px solid #E7DEF8;background:#fff;color:#1A194D;border-radius:999px;padding:12px 24px;font-weight:800;font-size:15px;cursor:pointer;transition:all .25s}
-.wa-tab.active{background:#F36C2A;color:#fff;border-color:#F36C2A}
-.wa-panel{display:none}.wa-panel.active{display:block;animation:waFade .45s ease}
-@keyframes waFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+<style id="wa-animated-mockup">
+.amk{background:#fff;border:1px solid #F1E4F8;border-radius:26px;box-shadow:0 30px 70px rgba(26,25,77,.16);overflow:hidden;text-align:left}
+.amk *{box-sizing:border-box}
+.amk-bar{display:flex;align-items:center;gap:8px;padding:12px 18px;background:linear-gradient(90deg,#F7F3FF,#FFF3E8);border-bottom:1px solid #F1E4F8}
+.amk-dot{width:11px;height:11px;border-radius:50%}
+.amk-title{margin-left:8px;font-weight:800;color:#1A194D;font-size:14px}
+.amk-live{margin-left:auto;background:#1A194D;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:5px 12px;border-radius:999px}
+.amk-live i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#25D366;margin-right:6px;animation:amkPulse 1.6s infinite}
+@keyframes amkPulse{0%,100%{opacity:1}50%{opacity:.25}}
+.amk-body{display:flex;min-height:430px}
+.amk-side{width:31%;min-width:210px;border-right:1px solid #F1E4F8;background:#FCFAFF;padding:16px 12px}
+.amk-side h4{margin:0 6px 12px;color:#1A194D;font-size:15px}
+.amk-conv{display:flex;gap:10px;padding:11px 10px;border-radius:14px;margin-bottom:6px;align-items:flex-start}
+.amk-conv.sel{background:#FFF3E8;border:1px solid #FFD3B3}
+.amk-av{width:38px;height:38px;border-radius:50%;color:#fff!important;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;font-size:13px;line-height:1;text-align:center;padding:0;text-indent:0;letter-spacing:0}
+.amk-conv b{color:#1A194D;font-size:13.5px;display:block;line-height:1.3}
+.amk-conv span{color:#7A7794;font-size:12px;line-height:1.35;display:block}
+.amk-unread{background:#25D366;color:#fff!important;line-height:1.4;text-align:center;border-radius:999px;font-size:11px;font-weight:800;padding:2px 7px;margin-left:auto;flex:none;animation:amkPulse 1.6s infinite}
+.amk-chat{flex:1;background:linear-gradient(160deg,#FDFBFF,#FFF7F0);display:flex;flex-direction:column;min-width:0}
+.amk-head{display:flex;align-items:center;gap:10px;padding:13px 18px;background:#fff;border-bottom:1px solid #F1E4F8;flex-wrap:wrap}
+.amk-head b{color:#1A194D;font-size:15px}
+.amk-head small{color:#25A244;font-weight:700;display:block;font-size:12px}
+.amk-pill{font-size:11.5px;font-weight:800;border-radius:999px;padding:5px 11px}
+.amk-pill.lab{background:#FFF1E6;color:#C2520F;border:1px solid #F5C9A8}
+.amk-pill.asg{background:#EEF4FF;color:#2456A6;border:1px solid #C4D7F5}
+.amk-thread{flex:1;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.amk-msg{max-width:78%;padding:11px 14px;border-radius:16px;font-size:14.5px;line-height:1.5;color:#2A2947;box-shadow:0 2px 8px rgba(26,25,77,.07);opacity:0;animation:amkIn 12s infinite}
+.amk-msg small{display:block;text-align:right;font-size:10.5px;color:#9B98B5;margin-top:3px}
+.amk-in{background:#fff;border:1px solid #F1E4F8;align-self:flex-start;border-bottom-left-radius:4px}
+.amk-out{background:#D9FDD3;align-self:flex-end;border-bottom-right-radius:4px}
+.amk-sys{align-self:center;background:#EFEAFF;color:#1A194D;font-weight:800;font-size:12.5px;padding:8px 16px;border-radius:999px;opacity:0;animation:amkPop 12s infinite;text-align:center}
+.amk-follow{align-self:stretch;background:#fff;border:1.5px dashed #F36C2A;border-radius:16px;padding:12px 16px;font-size:13.5px;color:#1A194D;opacity:0;animation:amkIn 12s infinite}
+.amk-follow b{color:#C2520F}
+.amk-typing{align-self:flex-end;background:#fff;border:1px solid #F1E4F8;border-radius:16px;padding:12px 16px;display:flex;gap:5px;opacity:0;animation:amkType 12s infinite}
+.amk-typing i{width:8px;height:8px;border-radius:50%;background:#B9B7D9;animation:amkBounce 1s infinite}
+.amk-typing i:nth-child(2){animation-delay:.15s}.amk-typing i:nth-child(3){animation-delay:.3s}
+@keyframes amkBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.d1{animation-delay:0s}.d2{animation-delay:2.2s}.d3{animation-delay:3.4s}.d4{animation-delay:5s}.d5{animation-delay:6.6s}.d6{animation-delay:8.2s}
+@keyframes amkIn{0%{opacity:0;transform:translateY(14px) scale(.97)}4%,86%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes amkPop{0%{opacity:0;transform:scale(.8)}5%,86%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+@keyframes amkType{0%,3%{opacity:0}8%,22%{opacity:1}27%,100%{opacity:0}}
+.amk-composer{display:flex;gap:10px;align-items:center;padding:13px 18px;background:#fff;border-top:1px solid #F1E4F8}
+.amk-input{flex:1;background:#F7F3FF;border-radius:999px;padding:11px 16px;color:#7A7794;font-size:13.5px}
+.amk-send{width:42px;height:42px;border-radius:50%;background:#F36C2A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+.amk-progress{height:4px;background:#F1E4F8}.amk-progress i{display:block;height:100%;background:linear-gradient(90deg,#F36C2A,#25D366);animation:amkBar 12s linear infinite}
+@keyframes amkBar{from{width:0}to{width:100%}}
+.amk:hover .amk-msg,.amk:hover .amk-sys,.amk:hover .amk-follow,.amk:hover .amk-typing,.amk:hover .amk-progress i,.amk:hover .amk-typing i{animation-play-state:paused}
+.amk-compact .amk-body{min-height:380px}.amk-compact .amk-side{display:none}
+@media(max-width:760px){.amk-side{display:none}.amk-body{min-height:0}.amk-thread{padding:16px 14px}.amk-msg{max-width:88%;font-size:14px}.amk-head{padding:11px 14px}}
+@media(prefers-reduced-motion:reduce){.amk *{animation:none!important}.amk-msg,.amk-sys,.amk-follow{opacity:1!important}.amk-typing{display:none}.amk-progress i{width:100%}}
 </style><style id="mobile-spacing-fix-2026-12-19">
 @media(max-width:760px){
 body.v4-has-hero main>section.hero:first-child,body.v4-has-hero .hero{padding-top:96px!important}
@@ -2279,7 +2320,27 @@ body.v4-has-hero main>section.hero:first-child,body.v4-has-hero .hero{padding-to
  </div>
 </section>
 
-<section class="lg-sec" style="background:linear-gradient(135deg,#F7F3FF,#FFF3E8)"><div class="lg-wrap"><div style="text-align:center;max-width:820px;margin:0 auto 28px"><span class="lg-eyebrow">REAL PRODUCT SCREENS</span><h2 style="color:#1A194D;font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:16px 0 14px">See the actual WhatsApp CRM workspace</h2><p style="line-height:1.75;margin:0">These are real screens from the product interface, not mockups. Demo and test data shown for illustration.</p></div><div class="wa-tabs"><button type="button" class="wa-tab active" data-wa-tab="0">Contacts</button><button type="button" class="wa-tab" data-wa-tab="1">Campaigns</button><button type="button" class="wa-tab" data-wa-tab="2">Automation</button></div><div style="max-width:1040px;margin:0 auto"><div class="wa-panel active" data-wa-panel="0"><div class="ui-crop" style="aspect-ratio:1760/630" role="img" aria-label="WhatsApp CRM services in Chennai, contact management with labels and tags"><img src="/assets/products/whatsapp-crm/contact-management.png" alt="WhatsApp CRM services in Chennai, contact management with labels and tags" loading="lazy" style="width:109.1%;left:-4.5%;top:-30.2%"><span class="ui-blur" style="left:0.0%;top:23.0%;width:11.1%;height:7.9%"></span></div><p style="text-align:center;color:#5A5878;margin:16px auto 0;max-width:760px;line-height:1.7">Contacts, labels and tags: new lead, follow-up, customer and prospect, all in one place.</p></div><div class="wa-panel" data-wa-panel="1"><div class="ui-crop" style="aspect-ratio:1460/790" role="img" aria-label="WhatsApp CRM services in Chennai, WhatsApp campaigns screen with completed template campaigns"><img src="/assets/products/whatsapp-crm/campaigns.png" alt="WhatsApp CRM services in Chennai, WhatsApp campaigns screen with completed template campaigns" loading="lazy" style="width:131.5%;left:-21.9%;top:-24.1%"><span class="ui-blur" style="left:19.9%;top:12.0%;width:58.9%;height:12.7%"></span><span class="ui-blur" style="left:19.9%;top:27.5%;width:58.9%;height:12.7%"></span><span class="ui-blur" style="left:19.9%;top:42.9%;width:58.9%;height:12.7%"></span><span class="ui-blur" style="left:19.9%;top:58.4%;width:58.9%;height:12.7%"></span><span class="ui-blur" style="left:19.9%;top:73.8%;width:58.9%;height:12.7%"></span><span class="ui-blur" style="left:19.9%;top:89.2%;width:58.9%;height:12.7%"></span></div><p style="text-align:center;color:#5A5878;margin:16px auto 0;max-width:760px;line-height:1.7">WhatsApp campaigns with approved templates, sent inside Meta rules. Test campaign names blurred.</p></div><div class="wa-panel" data-wa-panel="2"><div class="ui-crop" style="aspect-ratio:1565/630" role="img" aria-label="WhatsApp CRM services in Chennai, automation rules for new lead tagging and assignment"><img src="/assets/products/whatsapp-crm/automation-rules.png" alt="WhatsApp CRM services in Chennai, automation rules for new lead tagging and assignment" loading="lazy" style="width:122.7%;left:-17.6%;top:-30.2%"><span class="ui-blur" style="left:19.8%;top:58.4%;width:31.6%;height:4.8%"></span></div><p style="text-align:center;color:#5A5878;margin:16px auto 0;max-width:760px;line-height:1.7">Automation rules: new WhatsApp lead gets a label and an owner automatically.</p></div></div></div></section>
+<section class="lg-sec" style="background:linear-gradient(135deg,#F7F3FF,#FFF3E8)"><div class="lg-wrap"><div style="text-align:center;max-width:820px;margin:0 auto 28px"><span class="lg-eyebrow">EXAMPLE WORKSPACE</span><h2 style="color:#1A194D;font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:16px 0 14px">Watch one WhatsApp enquiry move through the team inbox</h2><p style="line-height:1.75;margin:0">Animated example workspace: customer chats arrive, your team replies, the enquiry gets an owner and a label, and follow-up is set. Sample business and sample data, shown for illustration.</p></div><div style="max-width:1040px;margin:0 auto"><div class="amk" role="img" aria-label="WhatsApp CRM services in Chennai, example animated team inbox with customer chats, assignment, labels and follow-up">
+<div class="amk-bar"><span class="amk-dot" style="background:#F36C2A"></span><span class="amk-dot" style="background:#F5C9A8"></span><span class="amk-dot" style="background:#25D366"></span><span class="amk-title">Example workspace &middot; Team Inbox</span><span class="amk-live"><i></i>PLAYING</span></div>
+<div class="amk-body">
+<div class="amk-side"><h4>All Conversations</h4>
+<div class="amk-conv sel"><span class="amk-av" style="background:#7C4DBE">SK</span><div><b>Example Silks Store</b><span>Please share the total price</span></div><span class="amk-unread">2</span></div>
+<div class="amk-conv"><span class="amk-av" style="background:#C2520F">FB</span><div><b>Example Bakery</b><span>Cake order for Saturday</span></div></div>
+<div class="amk-conv"><span class="amk-av" style="background:#0E7A5F">GS</span><div><b>Example Salon</b><span>Appointment fixed, Sunday 11 AM</span></div><span class="amk-unread">1</span></div>
+<div class="amk-conv"><span class="amk-av" style="background:#2456A6">CD</span><div><b>Example Dental Care</b><span>Reminder sent for tomorrow</span></div></div>
+</div>
+<div class="amk-chat">
+<div class="amk-head"><span class="amk-av" style="background:#7C4DBE">SK</span><div><b>Example Silks Store</b><small>online &middot; WhatsApp Business number</small></div><span class="amk-pill lab">Label: New enquiry</span><span class="amk-pill asg">Assigned: Priya</span></div>
+<div class="amk-thread">
+<div class="amk-msg amk-in d1">Vanakkam, I saw your collection on Instagram. What is the price range?<small>10:02 AM</small></div>
+<div class="amk-typing d2"><i></i><i></i><i></i></div>
+<div class="amk-msg amk-out d3">Vanakkam! Sharing the latest catalogue and price details here itself.<small>10:05 AM &#10003;&#10003;</small></div>
+<div class="amk-sys d4">Assigned to Priya &middot; Label: Interested &middot; Next step: quote</div>
+<div class="amk-msg amk-in d5">Looks good. Please share the total, I will confirm by evening.<small>10:19 AM</small></div>
+<div class="amk-follow d6"><b>Follow-up set:</b> tomorrow 10 AM if no reply &middot; Template ready inside Meta rules &middot; Owner can see the full history</div>
+</div>
+<div class="amk-composer"><span class="amk-input">Type a reply, or pick a saved template</span><span class="amk-send">&#10148;</span></div>
+</div></div><div class="amk-progress"><i></i></div></div><p style="text-align:center;color:#5A5878;margin:16px auto 0;max-width:760px;line-height:1.7">Team inbox, assignment, labels and follow-up in one workspace. Hover to pause the animation.</p></div></div></section>
 <section class="lg-sec" style="background:#fff">
  <div class="lg-wrap">
   <span class="lg-eyebrow">SEE IT WORK</span><h2 style="color:#1A194D;font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:16px 0 14px">One enquiry, handled by your whole team</h2>
@@ -2310,7 +2371,27 @@ body.v4-has-hero main>section.hero:first-child,body.v4-has-hero .hero{padding-to
    <p style="margin:22px 0 0"><a class="lg-btn" href="#enquiry">Get Your WhatsApp CRM Setup</a></p>
   </div>
   <div style="flex:1 1 480px;max-width:640px">
-   <div class="ui-crop" style="aspect-ratio:1760/510" role="img" aria-label="WhatsApp CRM services in Chennai, real contact management screen with labels and follow-up tags"><img src="/assets/products/whatsapp-crm/contact-management.png" alt="WhatsApp CRM services in Chennai, real contact management screen with labels and follow-up tags" loading="lazy" style="width:109.1%;left:-4.5%;top:-37.3%"><span class="ui-blur" style="left:0.0%;top:28.4%;width:11.1%;height:9.8%"></span></div><p style="font-size:14px;margin:12px 4px 0">Real product screen: contacts with labels for new leads, follow-up, customers and prospects. Demo data shown for illustration.</p>
+   <div class="amk amk-compact" role="img" aria-label="WhatsApp CRM services in Chennai, example animated team inbox with customer chats, assignment, labels and follow-up">
+<div class="amk-bar"><span class="amk-dot" style="background:#F36C2A"></span><span class="amk-dot" style="background:#F5C9A8"></span><span class="amk-dot" style="background:#25D366"></span><span class="amk-title">Example workspace &middot; Team Inbox</span><span class="amk-live"><i></i>PLAYING</span></div>
+<div class="amk-body">
+<div class="amk-side"><h4>All Conversations</h4>
+<div class="amk-conv sel"><span class="amk-av" style="background:#7C4DBE">SK</span><div><b>Example Silks Store</b><span>Please share the total price</span></div><span class="amk-unread">2</span></div>
+<div class="amk-conv"><span class="amk-av" style="background:#C2520F">FB</span><div><b>Example Bakery</b><span>Cake order for Saturday</span></div></div>
+<div class="amk-conv"><span class="amk-av" style="background:#0E7A5F">GS</span><div><b>Example Salon</b><span>Appointment fixed, Sunday 11 AM</span></div><span class="amk-unread">1</span></div>
+<div class="amk-conv"><span class="amk-av" style="background:#2456A6">CD</span><div><b>Example Dental Care</b><span>Reminder sent for tomorrow</span></div></div>
+</div>
+<div class="amk-chat">
+<div class="amk-head"><span class="amk-av" style="background:#7C4DBE">SK</span><div><b>Example Silks Store</b><small>online &middot; WhatsApp Business number</small></div><span class="amk-pill lab">Label: New enquiry</span><span class="amk-pill asg">Assigned: Priya</span></div>
+<div class="amk-thread">
+<div class="amk-msg amk-in d1">Vanakkam, I saw your collection on Instagram. What is the price range?<small>10:02 AM</small></div>
+<div class="amk-typing d2"><i></i><i></i><i></i></div>
+<div class="amk-msg amk-out d3">Vanakkam! Sharing the latest catalogue and price details here itself.<small>10:05 AM &#10003;&#10003;</small></div>
+<div class="amk-sys d4">Assigned to Priya &middot; Label: Interested &middot; Next step: quote</div>
+<div class="amk-msg amk-in d5">Looks good. Please share the total, I will confirm by evening.<small>10:19 AM</small></div>
+<div class="amk-follow d6"><b>Follow-up set:</b> tomorrow 10 AM if no reply &middot; Template ready inside Meta rules &middot; Owner can see the full history</div>
+</div>
+<div class="amk-composer"><span class="amk-input">Type a reply, or pick a saved template</span><span class="amk-send">&#10148;</span></div>
+</div></div><div class="amk-progress"><i></i></div></div><p style="font-size:14px;margin:12px 4px 0">Example workspace animation: labels for new enquiries, follow-up, customers and prospects. Sample data shown for illustration.</p>
   </div>
  </div>
 </section>
