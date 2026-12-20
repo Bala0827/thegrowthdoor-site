@@ -6,3 +6,4 @@ RewriteRule ^services/ai-agent-development/?$ https://thegrowthdoor.in/ai-agent-
 RewriteRule ^services/lead-generation-automation/?$ https://thegrowthdoor.in/lead-generation-automation-services-in-chennai/ [R=301,L]
 RewriteRule ^services/white-label-automation/?$ https://thegrowthdoor.in/white-label-automation-services-in-chennai/ [R=301,L]
 RewriteRule ^services/whatsapp-crm-system/?$ https://thegrowthdoor.in/whatsapp-crm/ [R=301,L]
+RewriteRule ^services/business-website/?$ https://thegrowthdoor.in/website-design-in-chennai/ [R=301,L]
