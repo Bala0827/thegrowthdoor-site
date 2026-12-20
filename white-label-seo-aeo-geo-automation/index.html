@@ -2521,6 +2521,17 @@ main details[open]>summary::after{transform:rotate(180deg)!important}
     <div><label for="wls-phone">Phone / WhatsApp number</label><input id="wls-phone" name="phone" type="tel" inputmode="tel" placeholder="10 digit mobile" required autocomplete="tel"></div>
     <div><label for="wls-loc">Location</label><input id="wls-loc" name="location" placeholder="City / area" required></div>
    </div>
+   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:16px 0 0">
+    <div><label for="wls-biz">Business name</label><input id="wls-biz" name="business_name" required autocomplete="organization"></div>
+    <div><label for="wls-type">Partner type</label><select id="wls-type" name="partner_type" required><option value="">Select</option><option>Freelancer</option><option>Agency</option><option>Company</option></select></div>
+    <div><label for="wls-clients-auto">Number of clients to automate</label><input id="wls-clients-auto" name="clients_to_automate" type="number" min="0" inputmode="numeric" required></div>
+    <div><label for="wls-monthly">Current monthly clients</label><input id="wls-monthly" name="monthly_clients" type="number" min="0" inputmode="numeric" required></div>
+   </div>
+   <fieldset style="border:0;padding:0;margin:16px 0 0"><legend style="font-weight:700;color:#1A194D;margin:0 0 10px">Services interested</legend>
+    <label style="display:inline-flex;gap:8px;align-items:center;margin:0 18px 8px 0"><input type="checkbox" name="services_interested" value="SEO"> SEO</label>
+    <label style="display:inline-flex;gap:8px;align-items:center;margin:0 18px 8px 0"><input type="checkbox" name="services_interested" value="AEO"> AEO</label>
+    <label style="display:inline-flex;gap:8px;align-items:center;margin:0 18px 8px 0"><input type="checkbox" name="services_interested" value="GEO"> GEO</label>
+   </fieldset>
    <div style="margin:16px 0"><label for="wls-service">Service you need</label>
     <select id="wls-service" name="service" required>
      <option selected>White Label SEO AEO GEO</option><option>White Label Automation</option>
@@ -2654,4 +2665,6 @@ main .wl-final-cta .lg-btn{background:#F36C2A!important;color:#fff!important}
 main .wl-final-cta .lg-btn2{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.18)!important;color:#fff!important}
 main .wl-final-cta a{color:#ffb287}
 @media(max-width:760px){main section.lg-sec{padding-top:40px!important;padding-bottom:40px!important}main .wl-final-cta{padding:44px 24px!important;border-radius:28px!important}main .lg-wrap{padding-left:20px!important;padding-right:20px!important}}
-</style></body></html>
+</style><script id="wls-form-capture-2026-12-20">
+document.addEventListener('submit',function(e){var f=e.target;if(!f.querySelector('#wls-biz')||f.dataset.wlsCaptured)return;var svc=[].slice.call(f.querySelectorAll('input[name="services_interested"]:checked')).map(function(c){return c.value}).join(', ')||'Not selected';var m=f.querySelector('#wls-msg');m.value=m.value+'\n\nBusiness name: '+f.querySelector('#wls-biz').value+'\nPartner type: '+f.querySelector('#wls-type').value+'\nClients to automate: '+f.querySelector('#wls-clients-auto').value+'\nCurrent monthly clients: '+f.querySelector('#wls-monthly').value+'\nLocation: '+f.querySelector('#wls-loc').value+'\nServices interested: '+svc;f.dataset.wlsCaptured='1';},true);
+</script></body></html>
