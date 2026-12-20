@@ -2340,8 +2340,9 @@ main details[open]>summary::after{transform:rotate(180deg)!important}
 .wls-tick{color:#F36C2A;font-weight:800;margin-right:6px}
 .wls-flow{background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(26,25,77,.16);padding:28px}
 .wls-flow h3{color:#1A194D;letter-spacing:1.5px;font-size:14px;margin:0 0 18px}
-.wls-step{background:#FFF7F0;border:1px solid #FFE0CC;border-radius:16px;padding:16px 18px;margin:0 0 12px;display:flex;gap:14px;align-items:flex-start}
-.wls-num{background:#F36C2A;color:#fff;border-radius:12px;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.wls-step{position:relative;overflow:hidden;background:#FFF7F0;border:1px solid #FFE0CC;border-radius:16px;padding:16px 18px;margin:0 0 12px;display:flex;gap:14px;align-items:flex-start}
+.wls-step .wls-num{background:#F36C2A;color:#fff!important;border-radius:12px;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.wls-ghostnum{position:absolute;right:14px;bottom:-10px;font-size:56px;font-weight:800;line-height:1;color:rgba(243,108,42,.16)!important;pointer-events:none}
 .wls-step b{color:#1A194D}.wls-step span{color:#5A5878}
 .wls-sec{padding:48px 0;background:#fff}
 .wls-sec.alt{background:linear-gradient(180deg,#fff 0%,#F2F5FF 100%)}
@@ -2411,10 +2412,10 @@ main details[open]>summary::after{transform:rotate(180deg)!important}
   </div>
   <div class="wls-flow">
    <h3>HOW IT WORKS FOR YOUR AGENCY</h3>
-   <div class="wls-step"><span class="wls-num">1</span><span><b>Your client asks your agency</b><br><span>SEO, AI search visibility or reporting request lands with you</span></span></div>
-   <div class="wls-step"><span class="wls-num">2</span><span><b>You scope with us</b><br><span>Deliverables, timeline and partner price agreed in writing</span></span></div>
-   <div class="wls-step"><span class="wls-num">3</span><span><b>We execute behind your brand</b><br><span>SEO, AEO and GEO work done and documented for you</span></span></div>
-   <div class="wls-step"><span class="wls-num">4</span><span><b>You report and retain the client</b><br><span>White label report, your brand, your invoice</span></span></div>
+   <div class="wls-step"><span class="wls-num">1</span><span class="wls-ghostnum">01</span><span><b>Your client asks your agency</b><br><span>SEO, AI search visibility or reporting request lands with you</span></span></div>
+   <div class="wls-step"><span class="wls-num">2</span><span class="wls-ghostnum">02</span><span><b>You scope with us</b><br><span>Deliverables, timeline and partner price agreed in writing</span></span></div>
+   <div class="wls-step"><span class="wls-num">3</span><span class="wls-ghostnum">03</span><span><b>We execute behind your brand</b><br><span>SEO, AEO and GEO work done and documented for you</span></span></div>
+   <div class="wls-step"><span class="wls-num">4</span><span class="wls-ghostnum">04</span><span><b>You report and retain the client</b><br><span>White label report, your brand, your invoice</span></span></div>
    <p style="color:#5A5878;margin:6px 0 0">Illustrative flow. Your scope is mapped from your client website and goals.</p>
   </div>
  </div></div>
