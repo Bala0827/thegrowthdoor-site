@@ -10,3 +10,4 @@ RewriteRule ^services/business-website/?$ https://thegrowthdoor.in/website-desig
 RewriteRule ^services/ecommerce-website/?$ https://thegrowthdoor.in/ecommerce-website-development-company-in-chennai/ [R=301,L]
 RewriteRule ^services/landing-page-design/?$ https://thegrowthdoor.in/landing-page-design/ [R=301,L]
 RewriteRule ^services/app-development/?$ https://thegrowthdoor.in/mobile-app-development-company-in-chennai/ [R=301,L]
+RewriteRule ^services/saas-development/?$ https://thegrowthdoor.in/saas-development-services-chennai/ [R=301,L]
