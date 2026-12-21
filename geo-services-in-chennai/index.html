@@ -2768,7 +2768,7 @@ main.lp-main .tgd-enquiry-form label{display:block;font-size:.85rem;font-weight:
 <span class="eyebrow">Enquiry</span><h2>Tell us your business, we check your AI visibility</h2>
 <p class="sub">Share your website and services. We reply with what AI tools currently say about your category in Chennai.</p>
 <div class="trust"><div>Call: +91 81488 23315</div><div>WhatsApp: +91 80566 20827</div><div>Porur, Chennai · contact@thegrowthdoor.in</div></div></div>
-<form class="form tgd-enquiry-form"><label>Name</label><input name="name" required><label>Email</label><input name="email" type="email"><label>Phone</label><input name="phone" required><label>Website URL</label><input name="website_url"><label>Location</label><input name="location"><label>Service</label><select name="service"><option selected>GEO Services in Chennai</option><option>SEO Services</option><option>AEO Services</option><option>Google Business Profile Setup</option></select><label>Message</label><textarea name="message" rows="4" placeholder="Your website and services"></textarea><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><p><small>By submitting, you agree to our privacy policy. We use your details only to respond to this enquiry.</small></p><button class="btn btn-p" type="submit" style="border:0;cursor:pointer;width:100%;justify-content:center">Send Enquiry</button></form>
+<form class="form tgd-enquiry-form"><div class="field"><label>Name</label><input name="name" required></div><div class="field"><label>Email</label><input name="email" type="email"></div><div class="field"><label>Phone</label><input name="phone" required></div><div class="field"><label>Website URL</label><input name="website_url"></div><div class="field"><label>Location</label><input name="location"></div><div class="field"><label>Service</label><select name="service"><option selected>GEO Services in Chennai</option><option>SEO Services</option><option>AEO Services</option><option>Google Business Profile Setup</option></select></div><div class="field full"><label>Message</label><textarea name="message" rows="4" placeholder="Your website and services"></textarea></div><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><p><small>By submitting, you agree to our privacy policy. We use your details only to respond to this enquiry.</small></p><button class="btn btn-p" type="submit" style="border:0;cursor:pointer;width:100%;justify-content:center">Send Enquiry</button></form>
 </div></section>
 
 <script>
@@ -2906,4 +2906,63 @@ main.lp-main .bento{grid-auto-rows:minmax(228px,auto)}main.lp-main .bento .card.
 @media(max-width:640px){main.lp-main .bento .card.wide{padding:26px 24px 38px}}
 
 main.lp-main .faq .chev{display:inline-flex;align-items:center;justify-content:center;line-height:0}main.lp-main .faq .chev svg{width:19px;height:19px;display:block}
-</style></body></html>
+</style><style id="glow-faq-form-fix-2026-12-21">
+main.lp-main .card.navy::before,main.lp-main .card.orange::before,main.lp-main .b-wide::before,main.lp-main .b-orange::before{content:none!important;background:none!important}
+main.lp-main .faq::before,main.lp-main .faq:before{content:none!important;background:none!important}
+main.lp-main .faq .chev{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:0!important;flex:none!important}
+main.lp-main .faq .chev svg{width:19px!important;height:19px!important;display:block!important}
+form.tgd-enquiry-form{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px 18px!important}
+form.tgd-enquiry-form .field{display:flex;flex-direction:column;gap:7px;min-width:0}
+form.tgd-enquiry-form .field.full,form.tgd-enquiry-form>p,form.tgd-enquiry-form>button,form.tgd-enquiry-form>.tgd-form-status{grid-column:1/-1}
+form.tgd-enquiry-form input,form.tgd-enquiry-form select,form.tgd-enquiry-form textarea{width:100%!important;box-sizing:border-box!important}
+.aeo-modal-box,.seo-modal-box,.geo-modal-box{width:min(780px,100%)!important}
+@media(max-width:640px){form.tgd-enquiry-form{grid-template-columns:1fr!important}}
+</style><style id="geo-popup-2026-12-21">
+.geo-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(18,26,54,.62);backdrop-filter:blur(4px)}
+.geo-modal.open{display:flex}
+.geo-modal-box{position:relative;width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:24px;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.35);font-family:Poppins,system-ui,sans-serif}
+.geo-modal-head{padding:26px 30px 0}
+.geo-modal-head h3{margin:0;color:#1A194D;font-size:1.45rem}
+.geo-modal-head p{margin:6px 0 0;color:#55536e}
+.geo-modal-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:#FFF1E8;color:#1A194D;font-size:22px;line-height:1;cursor:pointer;z-index:2}
+.geo-modal .tgd-enquiry-form{box-shadow:none!important;border-radius:0;padding:20px 30px 30px}
+.geo-modal .tgd-enquiry-form label{display:block;font-size:.85rem;font-weight:600;color:#1A194D;margin-bottom:6px}
+.geo-modal .tgd-enquiry-form input,.geo-modal .tgd-enquiry-form select,.geo-modal .tgd-enquiry-form textarea{width:100%;padding:13px 14px;border:1px solid #e0d9f5;border-radius:12px;margin:6px 0 14px;background:#fffbf6;font-family:inherit;box-sizing:border-box}
+body.geo-modal-open{overflow:hidden}
+@media(max-width:640px){.geo-modal{padding:0;align-items:stretch}.geo-modal-box{width:100%;max-height:none;border-radius:0}.geo-modal-head{padding:24px 22px 0}.geo-modal .tgd-enquiry-form{padding:18px 22px 28px}}
+</style><script id="geo-popup-js-2026-12-21">
+(function(){
+  var form=document.querySelector('#enquiry form.tgd-enquiry-form')||document.querySelector('form.tgd-enquiry-form');
+  if(!form) return;
+  if(!form.querySelector('.tgd-form-status')){
+    var st=document.createElement('p');st.className='tgd-form-status';st.setAttribute('role','status');
+    var btn=form.querySelector('button[type="submit"]');form.insertBefore(st,btn);
+  }
+  var home=form.parentNode,next=form.nextSibling,lastFocus=null;
+  var modal=document.createElement('div');modal.className='geo-modal';modal.id='aeo-enquiry-modal';
+  modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label','AEO enquiry form');
+  modal.innerHTML='<div class="geo-modal-box"><button class="geo-modal-close" type="button" aria-label="Close enquiry form">&times;</button><div class="geo-modal-head"><h3>Get your free AI audit</h3><p>Tell us about your business. We reply with next steps, no spam.</p></div><div class="geo-modal-slot"></div></div>';
+  document.body.appendChild(modal);
+  var slot=modal.querySelector('.geo-modal-slot');
+  function open(e){
+    if(e)e.preventDefault();
+    lastFocus=document.activeElement;
+    slot.appendChild(form);
+    modal.classList.add('open');document.body.classList.add('geo-modal-open');
+    var first=form.querySelector('input[name="name"]');if(first)setTimeout(function(){first.focus()},60);
+  }
+  function close(){
+    modal.classList.remove('open');document.body.classList.remove('geo-modal-open');
+    if(home)home.insertBefore(form,next);
+    if(location.hash==='#enquiry')history.replaceState(null,'',location.pathname+location.search);
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  document.querySelectorAll('a[href="#enquiry"],a.header-cta,a.mnav-cta').forEach(function(a){
+    a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',open);
+  });
+  modal.querySelector('.geo-modal-close').addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  if(location.hash==='#enquiry')open();
+})();
+</script><script id="popup-scroll-lock-2026-12-21">(function(){var prev='';function sync(){var open=document.querySelector('.aeo-modal.open,.seo-modal.open,.geo-modal.open');if(open){if(document.body.style.overflow!=='hidden'){prev=document.body.style.overflow;document.body.style.overflow='hidden';document.documentElement.style.overflow='hidden'}}else{document.body.style.overflow=prev;document.documentElement.style.overflow=''}}new MutationObserver(sync).observe(document.body,{attributes:true,subtree:true,attributeFilter:['class']});sync()})();</script></body></html>

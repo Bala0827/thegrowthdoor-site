@@ -2798,7 +2798,7 @@ main.lp-main .tgd-enquiry-form label{display:block;font-size:.85rem;font-weight:
 <p class="sub">Share your website and services. We reply with audit findings, scope and price in writing.</p>
 <div class="trust"><b>Prefer WhatsApp?</b><p style="color:#55526e">Message us on +91 80566 20827 with your website link.</p><a class="btn btn-s" href="https://wa.me/918056620827">Chat on WhatsApp</a></div>
 <div class="trust"><b>Call us</b><p style="color:#55526e">+91 81488 23315 · Porur, Chennai</p></div>
-</div><form class="form tgd-enquiry-form"><label>Name</label><input name="name" required><label>Email</label><input name="email" type="email"><label>Phone</label><input name="phone" required><label>Website URL</label><input name="website_url"><label>Location</label><input name="location"><label>Service</label><select name="service"><option selected>SEO Company in Chennai</option><option>AEO Services</option><option>GEO Services</option><option>Google Business Profile Setup</option></select><label>Message</label><textarea name="message" rows="4" placeholder="Your services and locations"></textarea><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><p><small>By submitting, you agree to our privacy policy. We use your details only to respond to this enquiry.</small></p><button class="btn btn-p" type="submit" style="border:0;cursor:pointer;width:100%;justify-content:center">Send Enquiry</button></form></div></section>
+</div><form class="form tgd-enquiry-form"><div class="field"><label>Name</label><input name="name" required></div><div class="field"><label>Email</label><input name="email" type="email"></div><div class="field"><label>Phone</label><input name="phone" required></div><div class="field"><label>Website URL</label><input name="website_url"></div><div class="field"><label>Location</label><input name="location"></div><div class="field"><label>Service</label><select name="service"><option selected>SEO Company in Chennai</option><option>AEO Services</option><option>GEO Services</option><option>Google Business Profile Setup</option></select></div><div class="field full"><label>Message</label><textarea name="message" rows="4" placeholder="Your services and locations"></textarea></div><input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off"><p><small>By submitting, you agree to our privacy policy. We use your details only to respond to this enquiry.</small></p><button class="btn btn-p" type="submit" style="border:0;cursor:pointer;width:100%;justify-content:center">Send Enquiry</button></form></div></section>
 
 <script>
 document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
@@ -2961,4 +2961,15 @@ body.seo-modal-open{overflow:hidden}
   if(location.hash==='#enquiry')open();
 })();
 </script>
-</body></html>
+<style id="glow-faq-form-fix-2026-12-21">
+main.lp-main .card.navy::before,main.lp-main .card.orange::before,main.lp-main .b-wide::before,main.lp-main .b-orange::before{content:none!important;background:none!important}
+main.lp-main .faq::before,main.lp-main .faq:before{content:none!important;background:none!important}
+main.lp-main .faq .chev{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:0!important;flex:none!important}
+main.lp-main .faq .chev svg{width:19px!important;height:19px!important;display:block!important}
+form.tgd-enquiry-form{display:grid!important;grid-template-columns:1fr 1fr!important;gap:16px 18px!important}
+form.tgd-enquiry-form .field{display:flex;flex-direction:column;gap:7px;min-width:0}
+form.tgd-enquiry-form .field.full,form.tgd-enquiry-form>p,form.tgd-enquiry-form>button,form.tgd-enquiry-form>.tgd-form-status{grid-column:1/-1}
+form.tgd-enquiry-form input,form.tgd-enquiry-form select,form.tgd-enquiry-form textarea{width:100%!important;box-sizing:border-box!important}
+.aeo-modal-box,.seo-modal-box,.geo-modal-box{width:min(780px,100%)!important}
+@media(max-width:640px){form.tgd-enquiry-form{grid-template-columns:1fr!important}}
+</style><script id="popup-scroll-lock-2026-12-21">(function(){var prev='';function sync(){var open=document.querySelector('.aeo-modal.open,.seo-modal.open,.geo-modal.open');if(open){if(document.body.style.overflow!=='hidden'){prev=document.body.style.overflow;document.body.style.overflow='hidden';document.documentElement.style.overflow='hidden'}}else{document.body.style.overflow=prev;document.documentElement.style.overflow=''}}new MutationObserver(sync).observe(document.body,{attributes:true,subtree:true,attributeFilter:['class']});sync()})();</script></body></html>
