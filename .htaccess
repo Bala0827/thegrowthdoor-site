@@ -8,3 +8,4 @@ RewriteRule ^services/white-label-automation/?$ https://thegrowthdoor.in/white-l
 RewriteRule ^services/whatsapp-crm-system/?$ https://thegrowthdoor.in/whatsapp-crm/ [R=301,L]
 RewriteRule ^services/business-website/?$ https://thegrowthdoor.in/website-design-in-chennai/ [R=301,L]
 RewriteRule ^services/ecommerce-website/?$ https://thegrowthdoor.in/ecommerce-website-development-company-in-chennai/ [R=301,L]
+RewriteRule ^services/landing-page-design/?$ https://thegrowthdoor.in/landing-page-design/ [R=301,L]
