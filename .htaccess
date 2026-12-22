@@ -14,3 +14,4 @@ RewriteRule ^services/saas-development/?$ https://thegrowthdoor.in/saas-developm
 RewriteRule ^services/seo-aeo-geo-services/?$ https://thegrowthdoor.in/seo-company-in-chennai/ [R=301,L]
 RewriteRule ^services/aeo-services/?$ https://thegrowthdoor.in/aeo-services-in-chennai/ [R=301,L]
 RewriteRule ^services/geo-services/?$ https://thegrowthdoor.in/geo-services-in-chennai/ [R=301,L]
+RewriteRule ^services/social-media-marketing/?$ https://thegrowthdoor.in/social-media-marketing-agency-in-chennai/ [R=301,L]
