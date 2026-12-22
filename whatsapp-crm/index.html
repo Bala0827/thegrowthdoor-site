@@ -3380,6 +3380,38 @@ table.cmp td.no{color:#B3261E;font-weight:700}
 function wireTabs(tabSel,panelAttr){document.querySelectorAll(tabSel).forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll(tabSel).forEach(function(x){x.classList.remove('on')});t.classList.add('on');var k=t.dataset.feat!==undefined?t.dataset.feat:t.dataset.ind;document.querySelectorAll('['+panelAttr+']').forEach(function(p){p.classList.toggle('on',p.getAttribute(panelAttr)===k)});});});}
 wireTabs('.feat-tab','data-feat-panel');wireTabs('.ind-tab','data-ind-panel');
 </script>
+<style id="wa-hero-timeline-fix-2026-12-22">
+/* Hero card height reduce */
+.wa-stage .amk-bar{padding:9px 16px!important}
+.wa-stage .amk-head{padding:8px 14px!important}
+.wa-stage .amk-thread{padding:11px 16px!important;gap:6px!important}
+.wa-stage .amk-msg{padding:7px 11px!important;font-size:13px!important;line-height:1.4!important}
+.wa-stage .amk-msg small{margin-top:1px!important}
+.wa-stage .amk-follow{padding:8px 12px!important;font-size:12.5px!important;line-height:1.4!important}
+.wa-stage .amk-typing{padding:8px 12px!important}
+.wa-stage .amk-composer{padding:9px 14px!important}
+.wa-stage .amk-input{padding:8px 14px!important}
+.wa-stage .amk-send{width:36px!important;height:36px!important}
+.wa-stage .amk-side{padding:10px 10px!important}
+.wa-stage .amk-conv{padding:7px 8px!important;margin-bottom:4px!important}
+.wa-stage .amk{border-radius:26px 26px 0 0!important;max-height:520px!important}.wa-stage .amk-body{max-height:452px!important;overflow:hidden!important}.wa-stage .amk-thread{overflow:hidden!important}@media(max-width:760px){.wa-stage .amk{max-height:560px!important}.wa-stage .amk-body{max-height:492px!important}}
+/* Price strip connected navy band */
+.wa-stage .fan-foot{margin-top:0!important;gap:0!important;background:linear-gradient(120deg,#1A194D 0%,#25236B 100%)!important;border-radius:0 0 26px 26px!important;overflow:hidden!important;box-shadow:0 24px 50px rgba(26,25,77,.24)!important;padding:8px!important}
+.wa-stage .fan-foot div{background:transparent!important;border:0!important;border-radius:16px!important;box-shadow:none!important;padding:16px 8px!important;color:#D9D7F2!important}
+.wa-stage .fan-foot div+div{border-left:1px solid rgba(255,255,255,.15)!important}
+.wa-stage .fan-foot div:first-child{background:#F36C2A!important;color:#fff!important;box-shadow:0 12px 28px rgba(243,108,42,.38)!important}
+.wa-stage .fan-foot b{color:#fff!important;font-size:20px!important;line-height:1.15!important}
+.wa-stage .fan-foot span{color:#D9D7F2!important;font-size:12px!important}
+.wa-stage .fan-foot div:first-child span{color:#fff!important}
+/* Timeline centre exact */
+main.lp-main .flow::before{top:-29px!important;left:55px!important;right:calc(25% - 48px)!important;height:4px!important}
+main.lp-main .step .num{box-sizing:border-box!important;top:-64px!important;left:16px!important;width:48px!important;height:48px!important}
+main.lp-main .step::before{left:39px!important}
+@media(max-width:900px){
+ main.lp-main .flow::before{top:12px!important;bottom:12px!important;left:35px!important;right:auto!important;width:4px!important;height:auto!important}
+ main.lp-main .step .num,main.lp-main .step:nth-child(even) .num{box-sizing:border-box!important;top:18px!important;left:-62px!important;width:44px!important;height:44px!important}
+}
+</style>
 </main>
 <script>
 const formHTML=`<div class="form-card" id="formCard"><button class="close" id="closeBtn" style="display:none">&times;</button>
