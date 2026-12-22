@@ -113,7 +113,7 @@
             </div>
             </div><a class="drop-all" href="/services/">See all 14 services and pricing</a></div></div>
       <div class="nav-drop"><a href="/#products">Products</a><div class="dropdown narrow"><div class="drop-cols"><div class="drop-group"><h5>Our Products</h5>
-              <a href="/whatsapp-crm/">WhatsApp CRM</a> <a href="/growmo-crm/">Growmo CRM</a> <a href="/crm-bundle/">CRM Bundle</a>
+              <a href="/whatsapp-crm/">WhatsApp CRM</a> <a href="/growmo-crm/">Growth CRM</a> <a href="/crm-bundle/">CRM Bundle</a>
             </div></div><a class="drop-all" href="/#products">See all products</a></div></div>
       <a href="/#solutions">Solutions</a>
       <a href="/blog/">Blogs</a>
@@ -146,7 +146,7 @@
     </div>
     </details>
     <div class="mnav-group"><p class="mnav-ghead">Products</p>
-      <a href="/whatsapp-crm/">WhatsApp CRM</a> <a href="/growmo-crm/">Growmo CRM</a> <a href="/crm-bundle/">CRM Bundle</a>
+      <a href="/whatsapp-crm/">WhatsApp CRM</a> <a href="/growmo-crm/">Growth CRM</a> <a href="/crm-bundle/">CRM Bundle</a>
     </div>
     <a href="/#solutions">Solutions</a>
     <a href="/blog/">Blogs</a>
@@ -257,7 +257,7 @@
    <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Phone / WhatsApp</label><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="15" placeholder="10 digit mobile" style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff">
    <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Website URL</label><input name="website_url" type="text" autocomplete="url" maxlength="160" placeholder="Your website, if you have one" style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff">
    <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Location</label><input name="location" type="text" autocomplete="address-level2" maxlength="80" placeholder="City / area" style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff">
-   <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Service</label><select name="service" required style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff"><option>WhatsApp CRM / API</option><option>Growmo CRM</option><option>CRM Bundle</option><option>AI Automation</option><option>SEO Services</option><option>Website Development</option><option selected>Something else</option></select>
+   <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Service</label><select name="service" required style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff"><option>WhatsApp CRM / API</option><option>Growth CRM</option><option>CRM Bundle</option><option>AI Automation</option><option>SEO Services</option><option>Website Development</option><option selected>Something else</option></select>
    <label style="display:block;font-weight:700;color:#1A194D;margin:0 0 6px">Message</label><textarea name="message" rows="4" required maxlength="1000" placeholder="Tell us what you want more of: enquiries, orders, bookings..." style="width:100%;box-sizing:border-box;border:1px solid #E7DEF8;border-radius:14px;padding:13px 16px;margin:0 0 16px;font:inherit;background:#fff"></textarea>
    <input name="company_website" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
    <button type="submit" style="background:#F36C2A;color:#fff;border:0;border-radius:999px;padding:15px 32px;font-weight:700;font-size:16px;cursor:pointer">Send Enquiry</button>
@@ -348,7 +348,7 @@ document.addEventListener("DOMContentLoaded", function () {
  function open(e){if(e)e.preventDefault();
    var txt=e&&e.currentTarget?(e.currentTarget.textContent||''):'';
    var sel=form.querySelector('select[name="service"]');
-   if(sel){var want=/growmo/i.test(txt)?'Growmo CRM':(/bundle/i.test(txt)?'CRM Bundle':(/crm demo/i.test(txt)?'WhatsApp CRM / API':null));
+   if(sel){var want=/growth/i.test(txt)?'Growth CRM':(/bundle/i.test(txt)?'CRM Bundle':(/crm demo/i.test(txt)?'WhatsApp CRM / API':null));
      if(want){for(var j=0;j<sel.options.length;j++){if(sel.options[j].text===want){sel.selectedIndex=j;break}}}}
    lastFocus=document.activeElement;
    if(form.parentNode&&form.parentNode!==slot){form.parentNode.insertBefore(marker,form);slot.appendChild(form)}
