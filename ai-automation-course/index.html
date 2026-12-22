@@ -191,19 +191,35 @@ h1{font-size:clamp(38px,4.4vw,56px);line-height:1.1;font-weight:800;margin:20px 
 .mod-cols .dl{background:var(--peach)}
 .mod-cols small{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--orange);margin-bottom:6px}
 .mod-cols b{color:var(--navy);font-size:14.5px;line-height:1.45}
-/* projects bento */
-.proj-sec{background:radial-gradient(800px 420px at 100% 0,#ffe3cf,transparent 60%),linear-gradient(180deg,#fff8f2,#fff)}
-.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
-.proj{border-radius:24px;padding:26px;color:#fff;min-height:172px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s;position:relative;overflow:hidden}
-.proj:hover{transform:translateY(-6px)}
-.proj:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.14);right:-70px;top:-70px}
-.proj .pn{font-size:14px;font-weight:800;letter-spacing:.14em;opacity:.85}
-.proj h3{font-size:19px;line-height:1.35;position:relative;z-index:1}
-.proj.wide{grid-column:span 2}
-.proj small{opacity:.88;line-height:1.55;position:relative;z-index:1}
-.g1{background:linear-gradient(135deg,#2a2778,#17164a)}.g2{background:linear-gradient(135deg,#F36C2A,#F36C2A)}
-.g3{background:linear-gradient(135deg,#1A194D,#1A194D)}.g4{background:linear-gradient(135deg,#F36C2A,#1A194D)}
-.g5{background:linear-gradient(135deg,#F36C2A,#1A194D)}
+/* projects professional */
+.proj-sec{background:linear-gradient(180deg,#fff8f2,#fff)}
+.proj-head{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:end}
+.proj-proof{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:0 14px 34px rgba(26,25,77,.07)}
+.proj-proof b{color:var(--navy);font-size:16px}
+.proj-proof p{color:var(--mut);font-size:14px;line-height:1.65;margin-top:6px}
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;gap:18px;box-shadow:0 10px 28px rgba(26,25,77,.05);transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.pcard:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--orange),rgba(243,108,42,.12))}
+.pcard:hover{transform:translateY(-4px);border-color:#ffd9c2;box-shadow:0 20px 42px rgba(26,25,77,.11)}
+.picon{flex:0 0 54px;width:54px;height:54px;border-radius:16px;background:#fff1e7;display:grid;place-items:center}
+.picon svg{width:27px;height:27px;stroke:var(--orange);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pbody{min-width:0;flex:1}
+.pnum{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--orange);text-transform:uppercase}
+.pcard h3{color:var(--navy);font-size:19px;line-height:1.35;margin:7px 0 8px}
+.pcard p{color:var(--mut);font-size:14.5px;line-height:1.65}
+.pmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.pchip{font-size:12px;font-weight:700;color:var(--navy);background:#f4f2fb;border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+.pout{font-size:12.5px;font-weight:700;color:#c24e12;margin-left:auto}
+.pout:before{content:"\2713 ";color:var(--orange);font-weight:900}
+.capstone{margin-top:18px;background:linear-gradient(120deg,#1A194D,#2a2778);border-radius:24px;padding:34px;color:#fff;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;box-shadow:0 24px 48px rgba(26,25,77,.22)}
+.capstone .pnum{color:#ffb287}
+.capstone h3{font-size:27px;line-height:1.3;margin:9px 0 10px}
+.capstone p{color:rgba(255,255,255,.82);line-height:1.7;font-size:15px}
+.cap-list{display:grid;gap:11px}
+.cap-list span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;font-size:14px;font-weight:700}
+.cap-list span:before{content:"\2713 ";color:#ffb287;font-weight:900}
+@media(max-width:1020px){.proj-head{grid-template-columns:1fr}.proj-grid{grid-template-columns:1fr}.capstone{grid-template-columns:1fr}}
+@media(max-width:620px){.pcard{padding:22px;gap:14px}.picon{flex-basis:46px;width:46px;height:46px;border-radius:14px}.pcard h3{font-size:17.5px}.pout{margin-left:0;width:100%}.capstone{padding:26px 22px}.capstone h3{font-size:23px}}
 /* tools */
 .tools{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
 .tool{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:22px;display:flex;gap:15px;align-items:center;transition:.25s}
@@ -287,7 +303,7 @@ footer{background:#12113a;color:#ffe3cf;padding:64px 0 30px}
  .fw-step:nth-child(6):before{background:linear-gradient(90deg,#F36C2A,#1A194D)}
  .fw-step:nth-child(7):before{background:linear-gradient(90deg,#1A194D,#F36C2A)}
  .fw-step:nth-child(8):before{background:linear-gradient(90deg,#F36C2A,#F36C2A)}
- .bento,.tools{grid-template-columns:repeat(2,1fr)}
+ .tools{grid-template-columns:repeat(2,1fr)}
  .foot{grid-template-columns:1fr 1fr}
  .fc2{left:0}
 }
@@ -346,18 +362,18 @@ footer{background:#12113a;color:#ffe3cf;padding:64px 0 30px}
 <div class="mod"><button class="mod-head"><span class="mod-num">11</span><b>Deployment, Clients and Automation Business</b><span class="hrs">4 hrs</span><span class="chev">&#8964;</span></button><div class="mod-body"><p>Turn the skill into a professional paid service.</p><div class="mod-cols"><div class="lp"><small>LIVE PROJECT</small><b>Client-Ready Automation Package</b></div><div class="dl"><small>YOU CAN DELIVER</small><b>Proposal, demo and handover guide.</b></div></div></div></div>
 <div class="mod"><button class="mod-head"><span class="mod-num">12</span><b>Independent Industry Capstone Project</b><span class="hrs">8 hrs</span><span class="chev">&#8964;</span></button><div class="mod-body"><p>Prove it end to end, alone, like a client delivery.</p><div class="mod-cols"><div class="lp"><small>LIVE PROJECT</small><b>Industry Capstone Project</b></div><div class="dl"><small>YOU CAN DELIVER</small><b>Working project with presentation.</b></div></div></div></div>
 </div></div></div></section>
-<section class="proj-sec"><div class="wrap"><span class="eyebrow">Build, Not Just Watch</span><h2 style="margin-top:16px">10 guided projects. <em>1 capstone.</em></h2><p class="lead" style="margin-top:16px;max-width:680px">Every project is a system a real local business would pay for. The capstone is built by you alone, end to end.</p><div class="bento">
-<div class="proj g1 wide"><span class="pn">PROJECT 01</span><h3>AI Customer Enquiry Assistant</h3><small>Answers common questions in Tamil, English and Tanglish.</small></div>
-<div class="proj g2"><span class="pn">PROJECT 02</span><h3>Digital Lead Management System</h3></div>
-<div class="proj g3"><span class="pn">PROJECT 03</span><h3>Automatic Lead Notification System</h3></div>
-<div class="proj g4 wide"><span class="pn">PROJECT 04</span><h3>Intelligent Lead Routing System</h3><small>Qualify, assign and follow up without manual chasing.</small></div>
-<div class="proj g5"><span class="pn">PROJECT 05</span><h3>WhatsApp Business Receptionist</h3></div>
-<div class="proj g1"><span class="pn">PROJECT 06</span><h3>End-to-End Sales Automation</h3></div>
-<div class="proj g2 wide"><span class="pn">PROJECT 07</span><h3>Automated Appointment Management</h3><small>Booking, reminders and feedback on autopilot.</small></div>
-<div class="proj g3"><span class="pn">PROJECT 08</span><h3>AI Business Enquiry and Sales Agent</h3></div>
-<div class="proj g4"><span class="pn">PROJECT 09</span><h3>Automated Business Dashboard</h3></div>
-<div class="proj g5 wide"><span class="pn">PROJECT 10</span><h3>Client-Ready Automation Package</h3><small>Proposal, demo and handover, ready to sell.</small></div>
-</div></div></section>
+<section class="proj-sec"><div class="wrap"><div class="proj-head"><div><span class="eyebrow">Build, Not Just Watch</span><h2 style="margin-top:16px">10 guided projects. <em>1 capstone.</em></h2><p class="lead" style="margin-top:16px;max-width:640px">Every project is a working system a real local business would pay for. You build each one live in class, then prove it alone in the capstone.</p></div><div class="proj-proof"><b>Portfolio, not just a certificate</b><p>By the end you hold 10 working systems, a capstone presentation and a client-ready package you can demo and sell.</p></div></div><div class="proj-grid">
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h7M8.5 14.5h4"/></svg></span><div class="pbody"><span class="pnum">Project 01</span><h3>AI Customer Enquiry Assistant</h3><p>Answers common customer questions in Tamil, English and Tanglish, and hands over to a person when needed.</p><div class="pmeta"><span class="pchip">AI prompts</span><span class="pchip">WhatsApp</span><span class="pout">Sellable enquiry assistant</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v13c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-13"/><path d="M5 12c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8"/></svg></span><div class="pbody"><span class="pnum">Project 02</span><h3>Digital Lead Management System</h3><p>Every enquiry captured in one place with source, status and owner, so no lead sits in a notebook or chat.</p><div class="pmeta"><span class="pchip">Forms</span><span class="pchip">CRM</span><span class="pchip">Sheets</span><span class="pout">Clean lead database</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 1 0-12 0c0 6-2.5 7-2.5 7h17S18 15 18 9z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg></span><div class="pbody"><span class="pnum">Project 03</span><h3>Automatic Lead Notification System</h3><p>The moment a lead arrives, the right person gets an instant alert with the customer details attached.</p><div class="pmeta"><span class="pchip">n8n</span><span class="pchip">Alerts</span><span class="pout">Instant lead alerts</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h1.5"/></svg></span><div class="pbody"><span class="pnum">Project 04</span><h3>Intelligent Lead Routing System</h3><p>Qualify, assign and follow up automatically based on area, service and team availability.</p><div class="pmeta"><span class="pchip">n8n</span><span class="pchip">Conditions</span><span class="pout">No manual chasing</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l1.5 5L8 11a13 13 0 0 0 5 5l2-2.5 5 1.5v4a2 2 0 0 1-2.2 2A18 18 0 0 1 3 6.2 2 2 0 0 1 5 4z"/></svg></span><div class="pbody"><span class="pnum">Project 05</span><h3>WhatsApp Business Receptionist</h3><p>A professional first reply on the official WhatsApp Business Platform, with menu, timing and handover.</p><div class="pmeta"><span class="pchip">WhatsApp API</span><span class="pchip">CRM</span><span class="pout">Shared team inbox</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div class="pbody"><span class="pnum">Project 06</span><h3>End-to-End Sales Automation</h3><p>Capture enquiries from every source and run structured follow-ups until the sale is won or closed.</p><div class="pmeta"><span class="pchip">Multi-source</span><span class="pchip">Follow-up</span><span class="pout">Full sales pipeline</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15.5l2.5 2.5 4.5-4.5"/></svg></span><div class="pbody"><span class="pnum">Project 07</span><h3>Automated Appointment Management</h3><p>Booking, reminders, rescheduling and feedback on autopilot for clinics, salons and consultants.</p><div class="pmeta"><span class="pchip">Calendar</span><span class="pchip">Reminders</span><span class="pout">Fewer no-shows</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.5M12 4.5h.01"/><circle cx="9.5" cy="13.5" r=".6" fill="currentColor"/><circle cx="14.5" cy="13.5" r=".6" fill="currentColor"/><path d="M9.5 16.8h5"/></svg></span><div class="pbody"><span class="pnum">Project 08</span><h3>AI Business Enquiry and Sales Agent</h3><p>An AI agent that knows one business, answers from its own knowledge and takes only approved actions.</p><div class="pmeta"><span class="pchip">AI agent</span><span class="pchip">Knowledge base</span><span class="pout">Custom business agent</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M3.5 9.5h17M8 17v-3.5M12 17V12M16 17v-5"/></svg></span><div class="pbody"><span class="pnum">Project 09</span><h3>Automated Business Dashboard</h3><p>Daily owner reports on enquiries, sales, pending tasks and team work, without manual sheet updates.</p><div class="pmeta"><span class="pchip">Reports</span><span class="pchip">Dashboard</span><span class="pout">Owner-ready reports</span></div></div></article>
+<article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 4 7.5v9l8 4 8-4v-9l-8-4z"/><path d="M4 7.5l8 4 8-4M12 11.5v9"/></svg></span><div class="pbody"><span class="pnum">Project 10</span><h3>Client-Ready Automation Package</h3><p>Proposal, live demo, pricing and handover guide, packaged the way a paying client expects it.</p><div class="pmeta"><span class="pchip">Proposal</span><span class="pchip">Demo</span><span class="pout">Ready to sell</span></div></div></article>
+</div><div class="capstone"><div><span class="pnum">Capstone Project</span><h3>Independent Industry Capstone</h3><p>Pick one real industry, analyse the business, build the full automation yourself and present it like a client delivery. This is the project your certificate is judged on.</p></div><div class="cap-list"><span>Built alone, end to end</span><span>Presented like a client delivery</span><span>70% pass mark for certification</span></div></div></div></section>
 <section style="background:linear-gradient(180deg,#fffaf5,#fff)"><div class="wrap"><span class="eyebrow">Tools</span><h2 style="margin-top:16px">One tool per job. <em>No confusion.</em></h2><div class="tools">
 <div class="tool"><i style="background:linear-gradient(135deg,#F36C2A,#F36C2Abb)">n8</i><span><b>n8n</b><small>Automation engine</small></span></div>
 <div class="tool"><i style="background:linear-gradient(135deg,#1A194D,#1A194Dbb)">W</i><span><b>WhatsApp CRM</b><small>Shared inbox</small></span></div>
