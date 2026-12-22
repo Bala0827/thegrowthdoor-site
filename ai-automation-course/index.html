@@ -193,7 +193,7 @@ h1{font-size:clamp(38px,4.4vw,56px);line-height:1.1;font-weight:800;margin:20px 
 .mod-cols b{color:var(--navy);font-size:14.5px;line-height:1.45}
 /* projects professional */
 .proj-sec{background:linear-gradient(180deg,#fff8f2,#fff)}
-.proj-head{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:end}
+.proj-head{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:end}.proj-head h2{font-size:clamp(30px,3.6vw,44px)}@media(max-width:620px){.proj-head{grid-template-columns:1fr}.proj-head h2{font-size:31px}}
 .proj-proof{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:0 14px 34px rgba(26,25,77,.07)}
 .proj-proof b{color:var(--navy);font-size:16px}
 .proj-proof p{color:var(--mut);font-size:14px;line-height:1.65;margin-top:6px}
@@ -308,7 +308,7 @@ footer{background:#12113a;color:#ffe3cf;padding:64px 0 30px}
  .fc2{left:0}
 }
 @media(max-width:620px){
- section{padding:64px 0}.wrap{padding:0 18px}
+ section{padding:64px 0}.wrap{padding:0 20px}.eyebrow{max-width:100%}
  .hero{padding-top:132px}
  h1{font-size:42px}
  .stats{grid-template-columns:1fr 1fr}.stat{border-bottom:1px solid var(--line)}
@@ -362,7 +362,7 @@ footer{background:#12113a;color:#ffe3cf;padding:64px 0 30px}
 <div class="mod"><button class="mod-head"><span class="mod-num">11</span><b>Deployment, Clients and Automation Business</b><span class="hrs">4 hrs</span><span class="chev">&#8964;</span></button><div class="mod-body"><p>Turn the skill into a professional paid service.</p><div class="mod-cols"><div class="lp"><small>LIVE PROJECT</small><b>Client-Ready Automation Package</b></div><div class="dl"><small>YOU CAN DELIVER</small><b>Proposal, demo and handover guide.</b></div></div></div></div>
 <div class="mod"><button class="mod-head"><span class="mod-num">12</span><b>Independent Industry Capstone Project</b><span class="hrs">8 hrs</span><span class="chev">&#8964;</span></button><div class="mod-body"><p>Prove it end to end, alone, like a client delivery.</p><div class="mod-cols"><div class="lp"><small>LIVE PROJECT</small><b>Industry Capstone Project</b></div><div class="dl"><small>YOU CAN DELIVER</small><b>Working project with presentation.</b></div></div></div></div>
 </div></div></div></section>
-<section class="proj-sec"><div class="wrap"><div class="proj-head"><div><span class="eyebrow">Build, Not Just Watch</span><h2 style="margin-top:16px">10 guided projects. <em>1 capstone.</em></h2><p class="lead" style="margin-top:16px;max-width:640px">Every project is a working system a real local business would pay for. You build each one live in class, then prove it alone in the capstone.</p></div><div class="proj-proof"><b>Portfolio, not just a certificate</b><p>By the end you hold 10 working systems, a capstone presentation and a client-ready package you can demo and sell.</p></div></div><div class="proj-grid">
+<section class="proj-sec"><div class="wrap"><div class="proj-head"><div><span class="eyebrow">Build, Not Just Watch</span><h2 style="margin-top:16px">10 guided projects. <em style="white-space:nowrap">1 capstone.</em></h2><p class="lead" style="margin-top:16px;max-width:640px">Every project is a working system a real local business would pay for. You build each one live in class, then prove it alone in the capstone.</p></div><div class="proj-proof"><b>Portfolio, not just a certificate</b><p>By the end you hold 10 working systems, a capstone presentation and a client-ready package you can demo and sell.</p></div></div><div class="proj-grid">
 <article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M8.5 11h7M8.5 14.5h4"/></svg></span><div class="pbody"><span class="pnum">Project 01</span><h3>AI Customer Enquiry Assistant</h3><p>Answers common customer questions in Tamil, English and Tanglish, and hands over to a person when needed.</p><div class="pmeta"><span class="pchip">AI prompts</span><span class="pchip">WhatsApp</span><span class="pout">Sellable enquiry assistant</span></div></div></article>
 <article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v13c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-13"/><path d="M5 12c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8"/></svg></span><div class="pbody"><span class="pnum">Project 02</span><h3>Digital Lead Management System</h3><p>Every enquiry captured in one place with source, status and owner, so no lead sits in a notebook or chat.</p><div class="pmeta"><span class="pchip">Forms</span><span class="pchip">CRM</span><span class="pchip">Sheets</span><span class="pout">Clean lead database</span></div></div></article>
 <article class="pcard"><span class="picon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 1 0-12 0c0 6-2.5 7-2.5 7h17S18 15 18 9z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg></span><div class="pbody"><span class="pnum">Project 03</span><h3>Automatic Lead Notification System</h3><p>The moment a lead arrives, the right person gets an instant alert with the customer details attached.</p><div class="pmeta"><span class="pchip">n8n</span><span class="pchip">Alerts</span><span class="pout">Instant lead alerts</span></div></div></article>
@@ -433,7 +433,7 @@ footer{background:#12113a;color:#ffe3cf;padding:64px 0 30px}
 <div><h4>Products</h4><a href="/whatsapp-crm/">WhatsApp CRM</a><a href="/crm-software-in-chennai/">Growth CRM</a><a href="/crm-bundle/">CRM Bundle</a></div>
 <div><h4>Services</h4><a href="/ai-automation-services-in-chennai/">AI Automation</a><a href="/seo-company-in-chennai/">SEO Services</a><a href="/social-media-marketing-agency-in-chennai/">Social Media</a></div>
 <div><h4>Contact</h4><a href="tel:+918148823315">Call +91 81488 23315</a><a href="https://wa.me/918056620827">WhatsApp +91 80566 20827</a><a href="mailto:contact@thegrowthdoor.in">contact@thegrowthdoor.in</a></div>
-</div><div class="copy"><span>&copy; 2026 The Growth Door</span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div></div></footer>
+</div><div class="copy"><span>&copy; 2026 The Growth Door</span><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/crm-subscription-terms/">CRM Subscription Terms</a><a href="/refund-cancellation-policy/">Refund Policy</a></div></div></footer>
 <div class="overlay" id="overlay"><div class="modal"><button class="x" id="closeBtn" aria-label="Close">&times;</button>
 <h3>AI Automation Mastery Enquiry</h3><p>Fee and next batch timing will be shared with you directly.</p>
 <form class="tgd-enquiry-form" id="enqForm" novalidate><div class="fgrid">
