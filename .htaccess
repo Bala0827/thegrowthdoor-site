@@ -20,3 +20,4 @@ RewriteRule ^services/performance-marketing/?$ https://thegrowthdoor.in/performa
 RewriteRule ^services/video-editing/?$ https://thegrowthdoor.in/video-editing-services/ [R=301,L]
 RewriteRule ^video-editing-services-in-chennai/?$ https://thegrowthdoor.in/video-editing-services/ [R=301,L]
 RewriteRule ^services/poster-creative-pack/?$ https://thegrowthdoor.in/social-media-poster-design-in-chennai/ [R=301,L]
+RewriteRule ^services/linkedin-personal-branding/?$ https://thegrowthdoor.in/linkedin-personal-branding-services/ [R=301,L]
