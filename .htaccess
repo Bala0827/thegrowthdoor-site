@@ -17,3 +17,4 @@ RewriteRule ^services/geo-services/?$ https://thegrowthdoor.in/geo-services-in-c
 RewriteRule ^services/social-media-marketing/?$ https://thegrowthdoor.in/social-media-marketing-agency-in-chennai/ [R=301,L]
 RewriteRule ^services/google-business-profile-setup/?$ https://thegrowthdoor.in/google-business-profile-optimization-in-chennai/ [R=301,L]
 RewriteRule ^services/performance-marketing/?$ https://thegrowthdoor.in/performance-marketing-agency-in-chennai/ [R=301,L]
+RewriteRule ^services/video-editing/?$ https://thegrowthdoor.in/video-editing-services/ [R=301,L]
