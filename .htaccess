@@ -21,3 +21,6 @@ RewriteRule ^services/video-editing/?$ https://thegrowthdoor.in/video-editing-se
 RewriteRule ^video-editing-services-in-chennai/?$ https://thegrowthdoor.in/video-editing-services/ [R=301,L]
 RewriteRule ^services/poster-creative-pack/?$ https://thegrowthdoor.in/social-media-poster-design-in-chennai/ [R=301,L]
 RewriteRule ^services/linkedin-personal-branding/?$ https://thegrowthdoor.in/linkedin-personal-branding-services/ [R=301,L]
+RewriteRule ^services/seo-ai-search-care-plan/?$ https://thegrowthdoor.in/seo-company-in-chennai/ [R=301,L]
+RewriteRule ^services/ai-search-visibility-audit/?$ https://thegrowthdoor.in/aeo-services-in-chennai/ [R=301,L]
+RewriteRule ^services/growth-bundle/?$ https://thegrowthdoor.in/services/ [R=301,L]
