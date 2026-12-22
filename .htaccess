@@ -24,3 +24,4 @@ RewriteRule ^services/linkedin-personal-branding/?$ https://thegrowthdoor.in/lin
 RewriteRule ^services/seo-ai-search-care-plan/?$ https://thegrowthdoor.in/seo-company-in-chennai/ [R=301,L]
 RewriteRule ^services/ai-search-visibility-audit/?$ https://thegrowthdoor.in/aeo-services-in-chennai/ [R=301,L]
 RewriteRule ^services/growth-bundle/?$ https://thegrowthdoor.in/services/ [R=301,L]
+RewriteRule ^growmo-crm/?$ https://thegrowthdoor.in/growth-crm/ [R=301,L]
