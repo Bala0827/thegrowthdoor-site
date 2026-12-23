@@ -404,12 +404,29 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
       </div>
     </div>
   </section>
-  <section class="section" style="padding-top:0">
+  <section class="section fee-pass-section">
     <div class="container">
-      <h2 class="reveal">Course fee</h2>
-      <p class="section-sub reveal">One clear fee, no hidden charges. Batch dates and seat availability are shared on enquiry so you get current details directly.</p>
-      <div class="grid grid-3">
-        <article class="card reveal"><h3>Digital Marketing Course for Beginners</h3><p style="font-size:1.8rem;font-weight:800;color:#1A194D;margin:8px 0">Rs. 4,999</p><p>Live online in Tamil. Enquire for the upcoming batch.</p><p><a class="btn btn-orange" href="#enquiry" data-enquiry-popup="Digital Marketing Course for Beginners Enquiry">Enquire About the Batch</a></p></article>
+      <div class="fee-pass-head reveal">
+        <h2>Course fee, <em>clear and complete</em></h2>
+        <p>See the full fee and exactly what it covers before you enquire. Batch dates and seat availability are shared on enquiry so you get current details directly.</p>
+      </div>
+      <div class="fee-pass reveal">
+        <div class="fee-pass-main">
+          <span class="fee-pass-label"><i></i>Beginner batch pass</span>
+          <h3>Digital Marketing Course for Beginners</h3>
+          <div class="fee-pass-price"><strong>Rs. 4,999</strong><span>complete<br>course fee</span></div>
+          <p>One clear fee for the complete beginner track. No hidden charges, and your batch details come directly on enquiry.</p>
+          <div class="fee-pass-actions">
+            <a class="btn btn-orange" href="#enquiry" data-enquiry-popup="Digital Marketing Course for Beginners Enquiry">Enquire About the Batch</a>
+            <a class="fee-pass-wa" href="https://wa.me/918056620827?text=Hi%20The%20Growth%20Door%2C%20I%20want%20details%20about%20the%20Digital%20Marketing%20Course%20for%20Beginners.%20Please%20share%20batch%20and%20fee%20details." target="_blank" rel="noopener">Ask on WhatsApp</a>
+          </div>
+        </div>
+        <div class="fee-pass-cover">
+          <h3>What this fee covers</h3>
+          <p>Live teaching, practical building and a clear outcome. Nothing important is kept outside the fee as a surprise.</p>
+          <div class="fee-cover-list"><div class="fee-cover-row"><span class="fee-cover-num">01</span><div><h4>30 live hours</h4><p>12 live online sessions over 6 weekends, taught in Tamil.</p></div></div><div class="fee-cover-row"><span class="fee-cover-num">02</span><div><h4>11 practical modules</h4><p>SEO, social media, Meta Ads, Google Ads, WhatsApp and AI tools inside every module.</p></div></div><div class="fee-cover-row"><span class="fee-cover-num">03</span><div><h4>Lab output every session</h4><p>You keep a practice website, content set, ad campaign draft and WhatsApp setup for your portfolio.</p></div></div><div class="fee-cover-row"><span class="fee-cover-num">04</span><div><h4>Small batch learning</h4><p>Practical guidance in a small batch, built for students, freshers and career starters.</p></div></div></div>
+          <div class="fee-pass-note"><b>Before you join</b><span>Confirm the upcoming batch date, seat availability and exact syllabus on enquiry.</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -734,6 +751,48 @@ body:not(.v4-has-hero) main>section.hero:first-child{padding-top:118px!important
 .v5-learn-photo{margin:0 0 40px}.v5-learn-photo img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:center 38%;display:block;border-radius:24px;box-shadow:0 22px 48px rgba(26,25,77,.16)}
 .v5-learn-photo figcaption{color:#4A4773;font-size:.92rem;margin-top:12px}
 @media(max-width:860px){.v5-photo-grid{grid-template-columns:1fr;gap:30px}.v5-hero-photo figcaption{display:block}.v5-hero-photo figcaption span{display:block;margin-top:6px}.v5-learn-photo img{aspect-ratio:4/3}}
+</style><style id="academy-v7-fee-pass">
+/* V7 unique course fee pass */
+.fee-pass-section{background:linear-gradient(135deg,#FFF7EF 0%,#F4F1FF 58%,#FFF9F3 100%)!important;overflow:hidden}
+.fee-pass-head{max-width:760px;margin:0 auto 34px;text-align:center}
+.fee-pass-head h2{color:#1A194D!important;padding-top:18px!important;margin:0 0 12px}
+.fee-pass-head h2:before{left:50%!important;transform:translateX(-50%)}
+.fee-pass-head h2 em{color:#F36C2A;font-style:italic}
+.fee-pass-head p{color:#55536E!important;line-height:1.75;margin:0;font-size:1.05rem}
+.fee-pass{position:relative;display:grid;grid-template-columns:.92fr 1.08fr;background:#fff;border:1px solid #E7E2F6;border-radius:30px;overflow:hidden;box-shadow:0 28px 70px rgba(26,25,77,.16)}
+.fee-pass:before,.fee-pass:after{content:"";position:absolute;left:calc(46% - 17px);width:34px;height:34px;border-radius:50%;background:#F8F2F4;border:1px solid #E7E2F6;z-index:3}
+.fee-pass:before{top:-18px}.fee-pass:after{bottom:-18px}
+.fee-pass-main{position:relative;background:radial-gradient(circle at 88% 8%,rgba(243,108,42,.55),transparent 34%),linear-gradient(155deg,#211E68,#14123F 72%);color:#fff;padding:46px 42px;display:flex;flex-direction:column;justify-content:center}
+.fee-pass-main:after{content:"";position:absolute;top:0;right:0;bottom:0;border-right:2px dashed rgba(255,255,255,.34)}
+.fee-pass-label{display:inline-flex;align-self:flex-start;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 13px;font-size:.78rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.fee-pass-label i{width:8px;height:8px;border-radius:50%;background:#F36C2A;box-shadow:0 0 0 5px rgba(243,108,42,.18)}
+.fee-pass-main h3{color:#fff!important;font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.25;margin:24px 0 8px;max-width:420px}
+.fee-pass-price{display:flex;align-items:flex-end;gap:12px;margin:18px 0 6px}
+.fee-pass-price strong{font-size:clamp(3.2rem,6vw,5.2rem);line-height:.95;letter-spacing:-.055em;color:#fff}
+.fee-pass-price span{color:#FFB38A;font-weight:800;padding-bottom:10px}
+.fee-pass-main>p{color:#D9D6F4!important;line-height:1.7;margin:8px 0 28px;max-width:430px}
+.fee-pass-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.fee-pass-actions .btn{border-radius:999px!important;padding:15px 24px!important}
+.fee-pass-wa{color:#fff!important;font-weight:800;text-decoration:none;border-bottom:2px solid #F36C2A;padding-bottom:3px}
+.fee-pass-cover{padding:42px 44px;background:linear-gradient(160deg,#fff,#FFFBF6)}
+.fee-pass-cover h3{color:#1A194D!important;font-size:1.45rem;margin:0 0 6px}
+.fee-pass-cover>p{color:#55536E!important;line-height:1.65;margin:0 0 24px}
+.fee-cover-list{display:grid;gap:0}
+.fee-cover-row{display:grid;grid-template-columns:54px 1fr;gap:16px;padding:17px 0;border-top:1px solid #ECE8F7;align-items:start}
+.fee-cover-row:last-child{border-bottom:1px solid #ECE8F7}
+.fee-cover-num{width:46px;height:46px;border-radius:15px;background:#FFF1E8;color:#D6531A;display:grid;place-items:center;font-weight:900;box-shadow:inset 0 0 0 1px #FFD9C4}
+.fee-cover-row h4{margin:1px 0 4px;color:#1A194D;font-size:1.02rem}
+.fee-cover-row p{margin:0;color:#55536E!important;line-height:1.6;font-size:.96rem}
+.fee-pass-note{display:flex;gap:12px;align-items:flex-start;margin-top:24px;background:#F1EFFF;border:1px solid #DED9FF;border-radius:18px;padding:17px 18px;color:#1A194D;line-height:1.6}
+.fee-pass-note b{color:#D6531A;white-space:nowrap}
+@media(max-width:900px){
+ .fee-pass{grid-template-columns:1fr;border-radius:26px}
+ .fee-pass:before,.fee-pass:after{display:none}
+ .fee-pass-main{padding:36px 28px 40px}.fee-pass-main:after{top:auto;left:0;right:0;border-right:0;border-bottom:2px dashed rgba(255,255,255,.34)}
+ .fee-pass-cover{padding:34px 26px}.fee-pass-actions .btn{width:100%;text-align:center;justify-content:center}.fee-pass-wa{margin:2px auto 0}
+ .fee-pass-price strong{font-size:3.05rem;white-space:nowrap}.fee-pass-price span{padding-bottom:5px}
+ .fee-cover-row{grid-template-columns:48px 1fr;gap:13px}.fee-pass-note{display:block}.fee-pass-note b{display:block;margin-bottom:3px}
+}
 </style><script src="/script.js?v=9"></script>
 <script src="/assets/v4-header-hero.js?v=6" defer></script>
 </body>
