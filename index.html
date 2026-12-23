@@ -564,29 +564,7 @@ body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
         <label>Phone / WhatsApp number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="15" placeholder="10 digit mobile"></label>
         <label>Location<input name="location" type="text" autocomplete="address-level2" required maxlength="80" placeholder="City / area"></label>
         <label class="full">Service you need
-          <select name="service" required required><option value="" selected>Select a service...</option>
-          <option>App Development</option>
-          <option>Website Development</option>
-          <option>E-commerce Development</option>
-          <option>Landing Page Development</option>
-          <option>SaaS Development</option>
-          <option>AI Automation</option>
-          <option>SEO Services</option>
-          <option>AI Search Visibility Audit</option>
-          <option>SEO / AI Search Care Plan</option>
-          <option>WhatsApp CRM / API</option>
-          <option>Growth CRM</option>
-          <option>CRM Bundle</option>
-          <option>Social Media Marketing</option>
-          <option>Performance Marketing</option>
-          <option>Poster / Creative Design</option>
-          <option>Video Editing</option>
-          <option>LinkedIn Personal Branding</option>
-          <option>Google Business Profile</option>
-          <option>Growth Bundle</option>
-          <option>Growmo Academy Training</option>
-          <option>Something else</option>
-          </select>
+          <select name="service" required required><option selected>Select a service...</option><option>AI Automation</option><option>n8n Automation</option><option>AI Agent Development</option><option>Lead Generation Automation</option><option>White Label Automation</option><option>Business Website</option><option>Ecommerce Website</option><option>Landing Page Design</option><option>App Development</option><option>SaaS Development</option><option>SEO Services</option><option>AEO Services</option><option>GEO Services</option><option>Google Business Profile</option><option>Social Media Management</option><option>Performance Marketing</option><option>Poster Design</option><option>Video Editing</option><option>LinkedIn Personal Branding</option><option>WhatsApp CRM</option><option>Growth CRM</option><option>CRM Bundle</option><option>Growmo Academy Courses</option><option>Something else</option></select>
         </label>
         <label class="full">Message<textarea name="message" required maxlength="1000" placeholder="Tell us what you want more of: enquiries, orders, bookings..."></textarea></label>
       </div>
@@ -952,5 +930,10 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 </script>
 <div class="bw-sticky"><a href="tel:+918148823315">Call Now</a><a href="https://wa.me/918056620827">WhatsApp</a></div>
-</body>
+<style id="menu-active-2026-12-23">
+header.svc-header .svc-nav .nav-drop>a.menu-parent-active{color:#F36C2A!important;font-weight:700!important}
+header.svc-header .dropdown a.menu-item-active{background:#FFF1E8!important;color:#F36C2A!important;font-weight:700!important;border-radius:10px!important;box-shadow:inset 3px 0 0 #F36C2A!important}
+header.svc-header .mobile-nav a.menu-item-active{color:#F36C2A!important;font-weight:800!important;background:#FFF1E8!important}
+header.svc-header .mobile-nav summary.menu-parent-active{color:#F36C2A!important;font-weight:800!important}
+</style><script id="menu-active-js-2026-12-23">(function(){var path=location.pathname.replace(/\/+$/,'/');if(path==='')path='/';document.querySelectorAll('header.svc-header a[href]').forEach(function(a){try{if(a.classList.contains('brand')||a.classList.contains('header-cta')||a.classList.contains('mnav-cta'))return;var u=new URL(a.href,location.origin);if(u.hash)return;var p=u.pathname.replace(/\/+$/,'/');if(p==='/services/')return;var match=(p===path)||(path.indexOf('/blog/')===0&&p==='/blog/');if(match){a.classList.add('menu-item-active');a.setAttribute('aria-current','page');var drop=a.closest('.nav-drop');if(drop){var parent=drop.querySelector(':scope > a');if(parent)parent.classList.add('menu-parent-active')}var det=a.closest('details');if(det){var sum=det.querySelector('summary');if(sum)sum.classList.add('menu-parent-active')}}}catch(e){}})})();</script></body>
 </html>
