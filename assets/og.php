@@ -26,7 +26,7 @@ function wrap($text,$font,$size,$maxw){$words=explode(' ',$text);$lines=array();
  if($cur!=='')$lines[]=$cur;return $lines;}
 $size=64;$lines=wrap($title,$tmp[800],$size,1056);
 while(count($lines)>3&&$size>36){$size-=4;$lines=wrap($title,$tmp[800],$size,1056);}
-$y=250;$lh=intval($size*1.18);
+$y=250;$lh=intval($size*1.3);
 foreach($lines as $i=>$ln){$c=($i===count($lines)-1&&count($lines)>1)?$orange:$white;imagettftext($im,$size,0,72,$y,$c,$tmp[800],$ln);$y+=$lh;}
 $y+=6;imagefilledrectangle($im,72,$y,172,$y+8,$orange);$y+=52;
 $slines=wrap($sub,$tmp[600],28,1056);
