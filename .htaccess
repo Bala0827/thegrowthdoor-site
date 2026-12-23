@@ -1,5 +1,6 @@
 # The Growth Door redirects
 RewriteEngine On
+RewriteRule ^assets/og/([a-z0-9-]+)\.png$ assets/og.php?slug=$1 [L,QSA]
 RewriteRule ^services/n8n-automation/?$ https://thegrowthdoor.in/n8n-automation-services-in-chennai/ [R=301,L]
 RewriteRule ^ai-automation/?$ https://thegrowthdoor.in/ai-automation-services-in-chennai/ [R=301,L]
 RewriteRule ^services/ai-agent-development/?$ https://thegrowthdoor.in/ai-agent-development-services-in-chennai/ [R=301,L]
