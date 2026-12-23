@@ -313,5 +313,10 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <script src="/assets/v3.js?v=1" defer></script>
 <script src="/assets/v4-header-hero.js?v=6" defer></script>
-</body>
+<style id="menu-active-2026-12-23">
+header.svc-header .svc-nav .nav-drop>a.menu-parent-active{color:#F36C2A!important;font-weight:700!important}
+header.svc-header .dropdown a.menu-item-active{background:#FFF1E8!important;color:#F36C2A!important;font-weight:700!important;border-radius:10px!important;box-shadow:inset 3px 0 0 #F36C2A!important}
+header.svc-header .mobile-nav a.menu-item-active{color:#F36C2A!important;font-weight:800!important;background:#FFF1E8!important}
+header.svc-header .mobile-nav summary.menu-parent-active{color:#F36C2A!important;font-weight:800!important}
+</style><script id="menu-active-js-2026-12-23">(function(){var path=location.pathname.replace(/\/+$/,'/');if(path==='')path='/';document.querySelectorAll('header.svc-header a[href]').forEach(function(a){try{if(a.classList.contains('brand')||a.classList.contains('header-cta')||a.classList.contains('mnav-cta'))return;var u=new URL(a.href,location.origin);if(u.hash)return;var p=u.pathname.replace(/\/+$/,'/');if(p==='/services/')return;var match=(p===path)||(path.indexOf('/blog/')===0&&p==='/blog/');if(match){a.classList.add('menu-item-active');a.setAttribute('aria-current','page');var drop=a.closest('.nav-drop');if(drop){var parent=drop.querySelector(':scope > a');if(parent)parent.classList.add('menu-parent-active')}var det=a.closest('details');if(det){var sum=det.querySelector('summary');if(sum)sum.classList.add('menu-parent-active')}}}catch(e){}})})();</script></body>
 </html>
