@@ -4,7 +4,7 @@
   window.__TGD_SITE_WIDGETS_LOADED__ = true;
 
   var style = document.createElement("style");
-  style.textContent = "@media (max-width: 760px) { #gc-launcher { bottom: calc(76px + env(safe-area-inset-bottom)) !important; } }";
+  style.textContent = "#gc-launcher { bottom: 92px !important; } #gc-panel { bottom: 158px !important; max-height: calc(100vh - 178px); overflow-y: auto; } @media (max-width: 760px) { #gc-launcher { bottom: calc(152px + env(safe-area-inset-bottom)) !important; } #gc-panel { bottom: calc(218px + env(safe-area-inset-bottom)) !important; max-height: calc(100vh - 238px); } }";
   document.head.appendChild(style);
 
   var script = document.createElement("script");
